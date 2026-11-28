@@ -6,7 +6,7 @@ Nese jen vstupy města, žádný kód jádra ani hotové dlaždice:
 | soubor | obsah |
 |---|---|
 | `package.json` | npm balíček (`name`, `version`, `dependencies`) a hlavička mapy pod klíčem `3dmap`: id, contract, pořadí v mapě, licence |
-| `manifest.json` | oblast: zatím centrum (4 dlaždice 2,3 × 2,3 km kolem Husova náměstí), terén DMR 5G |
+| `manifest.json` | oblast: celá obec Rakovník (12 dlaždic 2,3 × 2,3 km, hranice obce + 100 m), terén DMR 5G |
 | `map.json` | oblasti živého 3D a výchozí pohled (zapisuje stavba oblasti) |
 | `area.json` | hlavička specialit (modely, stáda, povrchy přibudou jako další soubory) |
 | `transit/pid.json` | MHD podle jízdních řádů PID (GTFS, CC BY 4.0) se snímkem v `transit/data/pid.json` |

@@ -10,11 +10,11 @@ souboru platí jen pro toto repo a mají přednost.
 ## Obsah
 
 - `package.json`: npm balíček (`name`, `version`, `dependencies` s knihovnami pluginů, `peerDependencies`) s hlavičkou mapy pod klíčem `3dmap` (id, contract, pořadí v mapě `order`, licence, odkaz na 2D izomapu Rakovníku). Verze je npm `version`, vydání je tag `vX.Y.Z`.
-- `manifest.json`: manifest oblasti pro `python -m pipeline.area`. Zatím centrum: 4 dlaždice (Husovo náměstí, staré
-  město, sídliště, nádraží), podoblasti `regions: auto` (nejvýš 5 dlaždic), terén z DMR 5G. Celá obec je 12 dlaždic:
-  geometrie `polygon` s hranicí obce Rakovník (OSM relace 442374, `api.openstreetmap.org/api/0.6/relation/442374/full.json`,
-  vnější prstenec zjednodušený na ~25 m, ODbL) a `buffer_m: 100`; přidat ji vedle dlaždic a pustit `run` (oblast se
-  jen zvětší).
+- `manifest.json`: manifest oblasti pro `python -m pipeline.area`. Celá obec: 12 dlaždic, 4 podoblasti (`regions: auto`,
+  nejvýš 5 dlaždic), terén z DMR 5G. Geometrie jsou původní 4 dlaždice centra (Husovo náměstí, staré město, sídliště,
+  nádraží) a `polygon` s hranicí obce Rakovník (OSM relace 442374, `api.openstreetmap.org/api/0.6/relation/442374/full.json`,
+  vnější prstenec zjednodušený na ~25 m, ODbL) s `buffer_m: 100`. Okrajová podoblast se zastávkami v Lišanech (sousední
+  obec) jízdní řád MHD nemá.
 - `map.json`: oblasti živého 3D a pohled; zapisuje ho `python -m pipeline.area add|run rakovnik`, ručně se needituje.
 - `area.json`: hlavička specialit. Další speciality (modely, stáda, povrchy, opravy terénu) přibudou jako soubory
   podle `docs/specials.md` v jádře.
