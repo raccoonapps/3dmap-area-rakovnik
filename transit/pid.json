@@ -13,5 +13,14 @@
   },
   "modes": ["bus"],
   "snapshot": "data/pid.json",
+  "live": {
+    "provider": "pid",
+    "license": {
+      "attribution": "PID (ROPID), Golemio / Operátor ICT",
+      "url": "https://pid.cz/o-systemu/opendata/",
+      "name": "CC BY 4.0",
+      "terms_note": "Polohy vozů PID ve formátu GTFS Realtime (api.golemio.cz/v2/vehiclepositions/gtfsrt/vehicle_positions.pb), odkaz ze stránky Otevřená data PID („Aktuální polohy vozů, zpoždění spojů“). Data přímo na pid.cz jsou pod CC BY 4.0, data z odkazovaných zdrojů se řídí licencí zdroje; dokumentace Golemio API uvádí klíč z api.golemio.cz/api-keys a limit 20 dotazů za 8 s na klíč. Feed odpovídá i bez klíče. Ověřeno 28. 11. 2026; před zveřejněním mapy ověřuje provozovatel mapy, při systematickém využití kontakt opendata@pid.cz."
+    }
+  },
   "note": "Rakovnické MHD i regionální autobusy PID, které oblastí projíždějí. Vzorový týden od data snímku, svátky a výluky mimo něj se neřeší."
 }
