@@ -3,6 +3,10 @@
 Balíček města pro jádro 3D mapy ([raccoonapps/3dmap](https://github.com/raccoonapps/3dmap), contract 0.2, druh `city`)
 ve vlastním repu. Nese jen vstupy města (oblast, nastavení mapy, speciality), žádný kód jádra ani hotové dlaždice.
 
+Společná pravidla všech rep raccoonapps jsou v [.agents/shared-rules.md](.agents/shared-rules.md) (spravuje je
+[raccoonapps/map-ai-notes](https://github.com/raccoonapps/map-ai-notes), tady se needitují). Pravidla v tomto
+souboru platí jen pro toto repo a mají přednost.
+
 ## Obsah
 
 - `package.json`: npm balíček (`name`, `version`, `dependencies` s knihovnami pluginů, `peerDependencies`) s hlavičkou mapy pod klíčem `3dmap` (id, contract, pořadí v mapě `order`, licence, odkaz na 2D izomapu Rakovníku). Verze je npm `version`, vydání je tag `vX.Y.Z`.
