@@ -22,10 +22,10 @@ souboru platí jen pro toto repo a mají přednost.
   připnutý snímek jízdního řádu `transit/data/pid.json`. Nový snímek (síť, ZIP ~50 MB):
   `python -m pipeline.specials fetch rakovnik pid`, do mapy bez nové přípravy scén `python -m pipeline.live3d.export --regions-only`.
 - `trains/`: všechny vlaky, které Rakovníkem projedou (301 vlaků JR2027, všechny linky a dopravci), po jedné lince na
-  směr z nádraží (`scope: section`, bez `train_numbers`): `vychod` (trať 120 na Lužnou, kolej 5; trať tam vede ~1,5 km
-  mimo mapu, vlak vjíždí na východním okraji), `zapad` (trať 161 přes Rakovník západ na Senomaty, kolej 2), `lubna`
+  směr z nádraží (`scope: section`, bez `train_numbers`): `vychod` (trať 120 na Lužnou, kolej 5, od Rakovník zastávky), `zapad` (trať 161 přes Rakovník západ na Senomaty, kolej 2), `lubna`
   (trať 162 na Lubnou, kolej 4), `chlum` (trať 174 na Chlum u Rakovníka, kolej 3) a `sever` (trať 126 na Chrášťany,
-  kolej 1 bez zastavovacího místa v OSM, `stop_position: false`). Vlak, který Rakovníkem projíždí z jednoho směru do
+  kolej 1 bez zastavovacího místa v OSM, `stop_position: false`). Linky na západ, do Lubné a na sever vjíždějí do mapy
+  na jejím okraji (vjezd s časem dopočteným z jízdního řádu). Vlak, který Rakovníkem projíždí z jednoho směru do
   druhého, se v odjezdu předá lince, kam pokračuje. Všechny vlaky směru se kreslí po jeho hlavní koleji.
   Podklady v `trains/data/`: `rakovnik-osm.json` (koleje a zastavovací místa z Overpass API, ODbL, otisk v receptech
   `axis`), `<směr>-geometry.json` (osy) a `<směr>-2027.zip` (zprávy CZPTT z JR2027, platí 13. 12. 2026 – 11. 12. 2027).
