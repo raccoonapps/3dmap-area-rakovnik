@@ -21,15 +21,16 @@ ve vlastním repu. Nese jen vstupy města (oblast, nastavení mapy, speciality),
 
 ## Pro agenta: instalace
 
-Z kořene pracovní kopie jádra (Python z `.venv`, na Windows `.venv/Scripts/python` s `PYTHONUTF8=1`):
+Balíček je npm balíček (`@raccoonapps/3dmap-area-rakovnik`, hlavička mapy pod klíčem `3dmap` v `package.json`, `docs/npm-packages.md`
+v jádře). Do pracovní kopie jádra (z kořene jádra, Python z `.venv`, na Windows s `PYTHONUTF8=1`):
 
-1. Vydaný balíček: v `packages.json` jádra je požadavek
-   `{ "id": "rakovnik", "kind": "city", "git": "https://github.com/raccoonapps/3dmap-area-rakovnik.git", "version": "^1.0" }`,
-   pak `python -m pipeline.packages update rakovnik` a `python -m pipeline.packages install`. Balíček se objeví
-   v `areas/rakovnik/` jako checkout zamčeného commitu.
-2. Vývoj: klon tohoto repa vedle jádra (`../3dmap-area-rakovnik`) a v jádře `packages.local.json`
-   `{ "only": ["rakovnik"], "paths": { "rakovnik": "../3dmap-area-rakovnik" } }`, pak `python -m pipeline.packages install`.
-   `areas/rakovnik` je pak odkaz na tuto složku a `only` omezí mapu, stavbu i kontroly jen na Rakovník.
+1. V `package.json` jádra je závislost `"@raccoonapps/3dmap-area-rakovnik": "github:raccoonapps/3dmap-area-rakovnik#semver:^1.1"`.
+2. `npm install` stáhne nejvyšší tag v rozsahu (i knihovny z `dependencies`) a zamkne ho v `package-lock.json` jádra;
+   pak `python -m pipeline.packages install` připojí balíček odkazem jako `areas/rakovnik/`.
+3. Vývoj: repo naklonuj vedle jádra (`../3dmap-area-rakovnik`), v jádře do `packages.local.json` dej
+   `{ "paths": { "rakovnik": "../3dmap-area-rakovnik" } }` a spusť `install`; `areas/rakovnik` je pak odkaz na tvou složku.
+   Jen Rakovník: přidej `"only": ["rakovnik"]`, mapa, stavba i kontroly pak vidí jen toto město.
+4. Knihovny pro pluginy patří do `dependencies` tohoto balíčku, knihovny jádra (three.js) do `peerDependencies`.
 
 ## Pro agenta: použití
 
@@ -47,9 +48,11 @@ Z kořene pracovní kopie jádra (Python z `.venv`, na Windows `.venv/Scripts/py
 
 ## Nová verze
 
-1. Změny v tomto repu, zvyš `version` v `package.json` (oprava 1.0.x, nová oblast nebo specialita 1.x.0, nekompatibilní 2.0.0).
-2. Kontrola v jádře (níže), commit, tag `vX.Y.Z`, push větve i tagu. Tag se po vydání neposouvá.
-3. V jádře `python -m pipeline.packages update rakovnik` a commit `packages.lock.json`.
+1. Změny dělej na větvi `release/<název>` (do `main` jen hotové vydání), zvyš `version` v `package.json`
+   (oprava 1.x.y+1, nová věc 1.x+1.0, nekompatibilní 2.0.0).
+2. Kontrola v jádře (níže), merge do `main`, tag `vX.Y.Z`, push větve i tagu. Tag se po vydání neposouvá.
+3. V jádře uprav rozsah závislosti v `package.json` (když je potřeba), `npm install` a commit `package.json`
+   a `package-lock.json`.
 
 ## Kontrola
 

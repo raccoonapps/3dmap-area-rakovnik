@@ -1,25 +1,36 @@
 {
-  "kind": "city",
-  "id": "rakovnik",
-  "version": "1.0.0",
-  "contract": "^0.2",
-  "title": "Rakovník",
-  "order": 60,
-  "views": [
-    "3d"
-  ],
-  "license": {
-    "attribution": "Balíček Rakovník, raccoonapps/3dmap",
-    "url": "https://github.com/raccoonapps/3dmap-area-rakovnik"
+  "name": "@raccoonapps/3dmap-area-rakovnik",
+  "version": "1.1.0",
+  "description": "Balíček města Rakovník pro 3D mapu (raccoonapps/3dmap)",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raccoonapps/3dmap-area-rakovnik.git"
   },
-  "links": [
-    {
-      "title": "Izometrický Rakovník (2D izomapa)",
-      "url": "https://izomapa-rakovnik.pages.dev",
-      "at": [
-        13.733177,
-        50.103718
-      ]
-    }
-  ]
+  "license": "AGPL-3.0-only",
+  "3dmap": {
+    "kind": "city",
+    "id": "rakovnik",
+    "contract": "^0.2",
+    "title": "Rakovník",
+    "order": 60,
+    "views": [
+      "3d"
+    ],
+    "license": {
+      "attribution": "Balíček Rakovník, raccoonapps/3dmap",
+      "url": "https://github.com/raccoonapps/3dmap-area-rakovnik"
+    },
+    "links": [
+      {
+        "title": "Izometrický Rakovník (2D izomapa)",
+        "url": "https://izomapa-rakovnik.pages.dev",
+        "at": [
+          13.733177,
+          50.103718
+        ]
+      }
+    ]
+  }
 }
