@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "title": "Rakovník – Lužná u Rakovníka (východ, trať 120)",
+  "line": "směr Lužná",
+  "scope": "section",
+  "source": {
+    "type": "czptt",
+    "file": "data/vychod-2027.zip",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/2027/"
+  },
+  "geometry": "data/vychod-geometry.json",
+  "axis": {
+    "osm": [
+      {
+        "file": "data/rakovnik-osm.json",
+        "sha256": "51e502cccdc89d3ce733706bcb0d71da1c5aee89c06436e5702dff51c7001a7a",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:120];(way[\"railway\"=\"rail\"](50.06,13.63,50.155,13.79);node[\"public_transport\"=\"stop_position\"][\"train\"=\"yes\"](50.06,13.63,50.155,13.79););(._;>;);out;",
+        "fetched": "2026-11-28"
+      }
+    ],
+    "stations": [
+      {
+        "id": "CZ:53466",
+        "name": "Rakovník zastávka",
+        "osm_node": 876196781
+      },
+      {
+        "id": "CZ:76094",
+        "name": "Rakovník",
+        "osm_node": 12290492732
+      }
+    ],
+    "include_ways": [
+      427616773
+    ],
+    "extension_m": [
+      20,
+      35
+    ]
+  },
+  "license": {
+    "attribution": "CIS JŘ; osa trati © přispěvatelé OpenStreetMap",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/",
+    "terms_note": "Jízdní řád z celostátního informačního systému (CZPTT, JR2027). Osa trati z OpenStreetMap (ODbL). Podmínky užití před zveřejněním ověřuje provozovatel mapy."
+  },
+  "sources": [
+    {
+      "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/2027/JR2027.ZIP",
+      "note": "zprávy CZPTT všech vlaků přes stanice osy; v Rakovníku tento směr stojí hlavně na koleji 5 (LocationSubsidiaryCode)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "note": "koleje a zastavovací místa stanic osy"
+    }
+  ],
+  "note": "Vlaky na Lužnou, Kladno a Prahu (R24, U14, osobní vlaky). Trať 120 vede mezi Rakovník zastávkou a Rakovníkem ~1,5 km mimo mapu, vlak vjíždí na východním okraji. Všechny vlaky tohoto směru se kreslí po jedné koleji; vlak, který Rakovníkem projíždí do jiného směru, se v odjezdu předá jeho lince. Jízdní řád platí od změny 13. 12. 2026."
+}
