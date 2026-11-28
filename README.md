@@ -10,6 +10,7 @@ Nese jen vstupy města, žádný kód jádra ani hotové dlaždice:
 | `map.json` | oblasti živého 3D a výchozí pohled (zapisuje stavba oblasti) |
 | `area.json` | hlavička specialit (modely, stáda, povrchy přibudou jako další soubory) |
 | `transit/pid.json` | MHD podle jízdních řádů PID (GTFS, CC BY 4.0) se snímkem v `transit/data/pid.json` |
+| `trains/r24.json` | vlaková linka R24 v mapě (úsek od východního okraje do Rakovníku), podklady v `trains/data/` |
 
 Návod pro agenta (instalace, použití, nová verze, kontrola) je v [AGENTS.md](AGENTS.md).
 
@@ -30,5 +31,6 @@ Nová verze: změny na větvi `release/<název>`, zvyš `version`, merge do `mai
 ## Zdroje dat
 
 Jízdní řády © PID (ROPID), otevřená data pod licencí CC BY 4.0 (https://pid.cz/o-systemu/opendata/), oříznuté
-na oblast a vzorový týden. Hranice obce © přispěvatelé OpenStreetMap (ODbL). Terén, ortofoto a výšky staveb ČÚZK, budovy a silnice
+na oblast a vzorový týden. Vlaky z celostátního jízdního řádu CIS JŘ (CZPTT, https://portal.cisjr.cz/pub/draha/celostatni/szdc/),
+osa trati © přispěvatelé OpenStreetMap (ODbL). Hranice obce © přispěvatelé OpenStreetMap (ODbL). Terén, ortofoto a výšky staveb ČÚZK, budovy a silnice
 Overture Maps a OpenStreetMap; uvedení zdrojů ukazuje mapa v patičce.

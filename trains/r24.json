@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "title": "R24 Praha – Rakovník (úsek Rakovník zastávka – Rakovník)",
+  "line": "R24",
+  "train_numbers": [
+    [1220, 1233],
+    [1560, 1560],
+    [1585, 1586]
+  ],
+  "scope": "section",
+  "source": {
+    "type": "czptt",
+    "file": "data/r24-2027.zip",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/2027/"
+  },
+  "geometry": "data/r24-geometry.json",
+  "axis": {
+    "osm": [
+      {
+        "file": "data/r24-osm.json",
+        "sha256": "bae39845314762b61bf21f642a57e27f5b78000ebe6ab409470ee50a3ce25c62",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:90];(way[\"railway\"=\"rail\"](50.075,13.675,50.135,13.760);node[\"railway\"~\"^(station|halt|stop)$\"](50.075,13.675,50.135,13.760);node[\"public_transport\"=\"stop_position\"][\"train\"=\"yes\"](50.075,13.675,50.135,13.760););(._;>;);out;",
+        "fetched": "2026-11-28"
+      }
+    ],
+    "stations": [
+      {"id": "CZ:53466", "name": "Rakovník zastávka", "osm_node": 876196781},
+      {"id": "CZ:76094", "name": "Rakovník", "osm_node": 12290492732}
+    ],
+    "include_ways": [427616773],
+    "extension_m": [20, 35]
+  },
+  "license": {
+    "attribution": "CIS JŘ; osa trati © přispěvatelé OpenStreetMap",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/",
+    "terms_note": "Jízdní řád z celostátního informačního systému (CZPTT, JR2027). Osa trati z OpenStreetMap (ODbL). Podmínky užití před zveřejněním ověřuje provozovatel mapy."
+  },
+  "sources": [
+    {
+      "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/2027/JR2027.ZIP",
+      "note": "zprávy CZPTT vlaků linky (CZPassengerServiceNumber 24); v Rakovníku stojí na koleji 5 (LocationSubsidiaryCode)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "note": "koleje trati 120 a stanic Rakovník zastávka a Rakovník (zastavovací místo koleje 5), spojka do koleje 5 je cesta 427616773"
+    }
+  ],
+  "note": "Úsek v mapě: vlaky R24 od Rakovník zastávka (vlak ji projíždí, tady vjíždí do mapy na východním okraji) do Rakovníku (kolej 5). Vlaky 1566 a 1590 jedou v Rakovníku po koleji 1 dál na Bečov nad Teplou, proto v lince nejsou. Jízdní řád platí od změny 13. 12. 2026."
+}
