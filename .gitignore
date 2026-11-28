@@ -1,0 +1,4 @@
+photos/
+build/
+*.zip.part
+.DS_Store

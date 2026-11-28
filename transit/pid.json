@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "title": "Pražská integrovaná doprava (PID) – autobusy v Rakovníku",
+  "source": {
+    "type": "gtfs",
+    "url": "https://data.pid.cz/PID_GTFS.zip"
+  },
+  "license": {
+    "attribution": "PID (ROPID), otevřená data",
+    "url": "https://pid.cz/o-systemu/opendata/",
+    "name": "CC BY 4.0",
+    "terms_note": "Data stažená z pid.cz jsou podle stránky Otevřená data PID pod licencí CC BY 4.0: lze je šířit s uvedením autora a provedených změn (snímek je oříznutý na zastávky v oblasti a vzorový týden). Ověřeno 28. 11. 2026; před zveřejněním mapy ověřuje provozovatel mapy."
+  },
+  "modes": ["bus"],
+  "snapshot": "data/pid.json",
+  "note": "Rakovnické MHD i regionální autobusy PID, které oblastí projíždějí. Vzorový týden od data snímku, svátky a výluky mimo něj se neřeší."
+}

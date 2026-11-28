@@ -1,0 +1,25 @@
+{
+  "kind": "city",
+  "id": "rakovnik",
+  "version": "1.0.0",
+  "contract": "^0.2",
+  "title": "Rakovník",
+  "order": 60,
+  "views": [
+    "3d"
+  ],
+  "license": {
+    "attribution": "Balíček Rakovník, raccoonapps/3dmap",
+    "url": "https://github.com/raccoonapps/3dmap-area-rakovnik"
+  },
+  "links": [
+    {
+      "title": "Izometrický Rakovník (2D izomapa)",
+      "url": "https://izomapa-rakovnik.pages.dev",
+      "at": [
+        13.733177,
+        50.103718
+      ]
+    }
+  ]
+}
