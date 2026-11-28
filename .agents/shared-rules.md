@@ -17,7 +17,8 @@ Pravidla v `AGENTS.md` konkrétního repa mají přednost.
 - Push jen hotové práce. Commit a push jen na pokyn uživatele.
 - Balíčky se vydávají přes větev `release/<název>`, do `main` jde jen hotové vydání. Verze podle semver
   (oprava x.y.z+1, nová věc x.y+1.0, nekompatibilní změna x+1.0.0; pro 0.x je nekompatibilní změna nová minor),
-  tag `vX.Y.Z`, push větve i tagu. Tag se po vydání neposouvá.
+  tag `vX.Y.Z`, push větve i tagu. Tag se po vydání neposouvá. Celý postup včetně zámku v jádře vede skill
+  `release-package` (`.claude/skills/` a `.agents/skills/` v každém repu).
 
 ## Testy a kontroly
 
