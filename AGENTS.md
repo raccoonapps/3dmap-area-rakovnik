@@ -28,9 +28,10 @@ souboru platí jen pro toto repo a mají přednost.
   na jejím okraji (vjezd s časem dopočteným z jízdního řádu). Vlak, který Rakovníkem projíždí z jednoho směru do
   druhého, se v odjezdu předá lince, kam pokračuje. Všechny vlaky směru se kreslí po jeho hlavní koleji.
   Podklady v `trains/data/`: `rakovnik-osm.json` (koleje a zastavovací místa z Overpass API, ODbL, otisk v receptech
-  `axis`), `<směr>-geometry.json` (osy) a `<směr>-2027.zip` (zprávy CZPTT z JR2027, platí 13. 12. 2026 – 11. 12. 2027).
+  `axis`), `<směr>-geometry.json` (osy) a `<směr>-cisjr.zip` (zprávy CZPTT z JR2026 a JR2027, platí 28. 11. 2026 – 11. 12. 2027, bez mimořádných změn
+  během roku, např. výluk).
   Osy znovu (po novém zveřejnění mapy nebo změně receptu): `python -m pipeline.specials train-axis rakovnik <směr>`;
-  jízdní řád z nového JR<rok>.zip: `python -m pipeline.specials train-source rakovnik <směr> --annual JR<rok>.zip --url …
+  jízdní řád z JR<rok>.zip (víc ročních řádů opakováním `--annual`/`--url`): `python -m pipeline.specials train-source rakovnik <směr> --annual JR<rok>.zip --url …
   --valid-from … --valid-to …` (návod `docs/specials.md` v jádře, oddíl Vlaky). Potřebuje jádro s úsekem linky,
   receptem osy a víc linkami naráz v prohlížeči (větev `feat/trains-any-line`).
 
