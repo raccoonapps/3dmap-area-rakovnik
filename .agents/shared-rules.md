@@ -2,7 +2,7 @@
 
 Platí pro každého agenta (Claude Code, Codex…) ve všech repech organizace raccoonapps. Zdroj je
 [raccoonapps/map-ai-notes](https://github.com/raccoonapps/map-ai-notes) `shared/rules.md`; do rep ho jako
-`.agents/shared-rules.md` kopíruje automatický PR. V repu ho needituj, změnu udělej ve zdroji.
+`.agents/shared-rules.md` zapisuje robot. V repu ho needituj (přepsal by se), změnu udělej ve zdroji přes PR.
 Pravidla v `AGENTS.md` konkrétního repa mají přednost.
 
 ## Komunikace
