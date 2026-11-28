@@ -5,7 +5,7 @@ ve vlastním repu. Nese jen vstupy města (oblast, nastavení mapy, speciality),
 
 ## Obsah
 
-- `package.json`: hlavička (id, verze, contract, pořadí v mapě `order`, licence, odkaz na 2D izomapu Rakovníku).
+- `package.json`: npm balíček (`name`, `version`, `dependencies` s knihovnami pluginů, `peerDependencies`) s hlavičkou mapy pod klíčem `3dmap` (id, contract, pořadí v mapě `order`, licence, odkaz na 2D izomapu Rakovníku). Verze je npm `version`, vydání je tag `vX.Y.Z`.
 - `manifest.json`: manifest oblasti pro `python -m pipeline.area`. Zatím centrum: 4 dlaždice (Husovo náměstí, staré
   město, sídliště, nádraží), podoblasti `regions: auto` (nejvýš 5 dlaždic), terén z DMR 5G. Celá obec je 12 dlaždic:
   geometrie `polygon` s hranicí obce Rakovník (OSM relace 442374, `api.openstreetmap.org/api/0.6/relation/442374/full.json`,

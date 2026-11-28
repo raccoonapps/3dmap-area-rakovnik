@@ -5,7 +5,7 @@ Nese jen vstupy města, žádný kód jádra ani hotové dlaždice:
 
 | soubor | obsah |
 |---|---|
-| `package.json` | hlavička balíčku: id, verze, contract, pořadí v mapě, licence |
+| `package.json` | npm balíček (`name`, `version`, `dependencies`) a hlavička mapy pod klíčem `3dmap`: id, contract, pořadí v mapě, licence |
 | `manifest.json` | oblast: zatím centrum (4 dlaždice 2,3 × 2,3 km kolem Husova náměstí), terén DMR 5G |
 | `map.json` | oblasti živého 3D a výchozí pohled (zapisuje stavba oblasti) |
 | `area.json` | hlavička specialit (modely, stáda, povrchy přibudou jako další soubory) |
@@ -13,14 +13,19 @@ Nese jen vstupy města, žádný kód jádra ani hotové dlaždice:
 
 Návod pro agenta (instalace, použití, nová verze, kontrola) je v [AGENTS.md](AGENTS.md).
 
-## Verze
+## Verze a instalace
 
-Verze jsou tagy `vX.Y.Z` (semver). Jádro je instaluje podle zámku:
+Balíček je npm balíček `@raccoonapps/3dmap-area-rakovnik` (hlavička mapy pod klíčem `3dmap` v `package.json`). Verze jsou tagy
+`vX.Y.Z` (semver). Jádro ho má v závislostech svého `package.json` a npm vybere nejvyšší tag v rozsahu:
 
 ```
-python -m pipeline.packages update rakovnik
-python -m pipeline.packages install
+npm install github:raccoonapps/3dmap-area-rakovnik#semver:^1.1   # v jádře: zapíše package.json a package-lock.json
+PYTHONUTF8=1 .venv/Scripts/python -m pipeline.packages install    # připojí balíček jako areas/rakovnik/
 ```
+
+Vývoj: repo vedle jádra a v jádře `packages.local.json` `{"paths": {"rakovnik": "../3dmap-area-rakovnik"}}`, pak `install`.
+Nová verze: změny na větvi `release/<název>`, zvyš `version`, merge do `main`, tag `vX.Y.Z`, push i tagu; v jádře
+`npm install`. Podrobně `docs/npm-packages.md` v jádře a [AGENTS.md](AGENTS.md).
 
 ## Zdroje dat
 
