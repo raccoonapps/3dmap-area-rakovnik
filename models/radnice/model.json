@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "Radnice",
+  "position": [13.7287146, 50.1041859],
+  "rotation_deg": -14.2,
+  "base": {"mode": "terrain", "offset_m": 0},
+  "match": {"mode": "footprint"},
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "radnice.glb",
+    "footprint_m": [[-10.78, -9.02], [10.79, -9.02], [10.79, 9.01], [-10.78, 9.01]]
+  },
+  "references": [
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovnik-Rathaus.jpg", "license": "CC BY-SA 4.0", "author": "SchiDD", "view": "průčelí z náměstí: krémová fasáda s cihlovými šambránami, balustrádová atika s vázami, věž s hodinami a bání, portál vpravo od věže"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_v%C4%9B%C5%BE_radnice.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "horní část věže: hodiny, zvonové okno, osmiboká báň s lucernou a křížem"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovnik_radnice_9811.JPG", "license": "CC BY-SA 3.0", "author": "Kenhy", "view": "shora z Vysoké brány: šedá sedlová střecha za atikou, hodiny i na bočních stěnách věže"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_pr%C5%AFchod_k_radnici_z_ulice_Na_Seky%C5%99e.jpg", "license": "CC BY 4.0", "author": "ŠJů", "view": "zezadu z ulice Na Sekyře: věž nad zadním traktem"}
+  ],
+  "sources": [
+    {"url": "https://cs.wikipedia.org/wiki/Rakovnick%C3%A1_radnice", "license": "CC BY-SA 4.0", "note": "jednopatrová budova se sedlovou střechou, rizalit s balustrádovou atikou, věž 39 m s hodinami, osmiboká cibulovitá báň s lucernou, bílá fasáda se štuky v cihlové barvě"},
+    {"url": "https://www.openstreetmap.org/way/114125285", "license": "ODbL", "note": "poloha, obrys a rizalit věže uprostřed severního průčelí k Husovu náměstí"}
+  ],
+  "note": "Zjednodušený model: přední trakt se sedlovou střechou za atikou, nižší zadní trakt s pultovou střechou; štuková výzdoba jen jako šambrány, pilastry a římsy, okna jsou tmavé plochy. Výšky říms a báně odečtené z fotek, celková výška 39 m podle cs.wiki."
+}
