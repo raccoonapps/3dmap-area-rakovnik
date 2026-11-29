@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "Velká zvonice u sv. Bartoloměje",
+  "position": [13.7331528, 50.103978],
+  "rotation_deg": -11.0,
+  "base": {"mode": "terrain", "offset_m": 0},
+  "match": {"mode": "footprint"},
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "velka-zvonice.glb",
+    "footprint_m": [[-5.88, 3.03], [0.06, 5.42], [5.8, 3.12], [5.64, -2.98], [0.16, -5.4], [-5.78, -3.19]]
+  },
+  "references": [
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Velk%C3%A1_zvonice,_od_%C5%BDi%C5%BEkova_n%C3%A1m%C4%9Bst%C3%AD.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "od východu: šestiboká podezdívka s omítnutým soklem a hrázděným pásem, měděná střecha, zvonové patro se šindelem a dvojitým žaluziovým oknem, zvonová střecha s hřebenovou ozdobou"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Zvonice_Rakovn%C3%ADk_01.jpg", "license": "CC BY-SA 4.0", "author": "Hedvika Šimková", "view": "celek z jihozápadu vedle kostela: proporce pater a vyhnutý okraj horní střechy"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Zvonice_Rakovn%C3%ADk_02.jpg", "license": "CC BY-SA 4.0", "author": "Hedvika Šimková", "view": "celek z jiné strany: hrázdění podezdívky a měděné střechy"}
+  ],
+  "sources": [
+    {"url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)", "license": "CC BY-SA 4.0", "note": "šestiboká podezdívka, patro s dvojitými žaluziovými okny, přestavba 1630"},
+    {"url": "https://www.openstreetmap.org/way/332096762", "license": "ODbL", "note": "poloha a šestiboký obrys"}
+  ],
+  "note": "Zjednodušený model; výšky (podezdívka 5,5 m, zvonové patro 9–17,4 m, hřeben 23 m) jsou odečtené z fotek, text je neuvádí. Hrázdění je naznačené svislými a vodorovnými trámy bez vzpěr, erby chybí."
+}
