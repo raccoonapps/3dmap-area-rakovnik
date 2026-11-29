@@ -1,6 +1,6 @@
 {
   "name": "@raccoonapps/3dmap-area-rakovnik",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Balíček města Rakovník pro 3D mapu (raccoonapps/3dmap)",
   "private": true,
   "type": "module",
