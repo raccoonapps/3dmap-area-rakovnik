@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "Pražská brána",
+  "position": [13.7343715, 50.1036449],
+  "rotation_deg": -28.8,
+  "base": {"mode": "terrain", "offset_m": 0},
+  "match": {"mode": "footprint"},
+  "clear_trees_radius_m": 8,
+  "shape": {
+    "type": "glb",
+    "file": "prazska-brana.glb",
+    "footprint_m": [[-4.88, -5.0], [4.88, -5.0], [4.88, 5.0], [-4.88, 5.0]]
+  },
+  "references": [
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_-_Pra%C5%BEsk%C3%A1_br%C3%A1na.jpg", "license": "CC BY-SA 4.0", "author": "Stanislav Dusík", "view": "čelo s průjezdem: lomený oblouk, valbová střecha z tašek s vikýřem a dvěma makovicemi, čtyři hrázděné nárožní věžičky na konzolách, dřevěný vstup na boku"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_br%C3%A1na,_od_Smetanovy.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "nároží: obě stěny z kvádrů, průjezd, rozmístění oken"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_br%C3%A1na_a_Pra%C5%BEsk%C3%A1_ulice.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "z Pražské ulice: boční stěna a vikýř"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%A1_br%C3%A1na_z_n%C3%A1dvo%C5%99%C3%AD_muzea.jpg", "license": "CC BY-SA 4.0", "author": "Leny Šmídová", "view": "z nádvoří muzea: krytý dřevěný vstup se schodištěm"}
+  ],
+  "sources": [
+    {"url": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A1_br%C3%A1na_(Rakovn%C3%ADk)", "license": "CC BY-SA 4.0", "note": "hranol 12,3 m, půdorys 9,8 × 9,47 m, pískovcové kvádry, sedlová střecha, čtyři nárožní věžičky na konzolách"},
+    {"url": "https://www.openstreetmap.org/way/114116015", "license": "ODbL", "note": "poloha a obrys"},
+    {"url": "https://www.openstreetmap.org/way/334298130", "license": "ODbL", "note": "průchod bránou (building_passage) určuje osu průjezdu"}
+  ],
+  "note": "Zjednodušený model: valbová střecha s krátkým hřebenem, výška hřebene (21,5 m) a věžiček odečtená z fotek; hrázdění věžiček jen svislé a vodorovné trámy, okna a průjezd jsou tmavé plochy."
+}
