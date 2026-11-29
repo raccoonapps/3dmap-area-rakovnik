@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "Kostel sv. Bartoloměje",
+  "position": [13.7332119, 50.1037224],
+  "rotation_deg": -10.0,
+  "base": {"mode": "terrain", "offset_m": 0},
+  "match": {"mode": "footprint"},
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "kostel-sv-bartolomeje.glb",
+    "footprint_m": [[-19.9, -14.3], [3.05, -14.3], [3.05, -7.5], [18.0, -7.5], [21.8, -1.45], [18.0, 4.6], [10.7, 4.6], [10.7, 11.0], [-19.9, 11.0]]
+  },
+  "references": [
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_kostel_svat%C3%A9ho_Bartolom%C4%9Bje,_z_ulice_V_Hradb%C3%A1ch.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "od severu: věž z kvádrů se strmou jehlanovou střechou, nižší severní boční loď, vysoká břidlicová střecha lodi, sanktusník, štít s kraby"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_kostel_sv._Bartolom%C4%9Bje.jpg", "license": "CC BY 4.0", "author": "ŠJů", "view": "od západu z náměstí: štít s kraby a křížem, dvě nárožní fiály, velké lomené okno, věž vlevo za štítem"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Bartolom%C4%9Bje.jpg", "license": "CC BY-SA 4.0", "author": "Valdemar", "view": "od východu: presbytář s vysokými lomenými okny a opěráky, sanktusník s lucernou, světlá omítka a pískovcové nároží"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1,_kostel_sv._Bartolom%C4%9Bje.jpg", "license": "CC BY 4.0", "author": "ŠJů", "view": "z Pražské ulice: silueta, sanktusník nad presbytářem a věž převyšující hřeben"}
+  ],
+  "sources": [
+    {"url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)", "license": "CC BY-SA 4.0", "note": "výška 15,7 m, věž nad sakristií u severní stěny presbytáře převyšuje hřeben, sanktusník nad presbytářem, břidlicová střecha"},
+    {"url": "https://www.openstreetmap.org/way/30985851", "license": "ODbL", "note": "poloha, obrys s opěráky, height=25 a roof:height=9 (hřeben 25 m)"},
+    {"url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer", "license": "ČÚZK, uvedení zdroje", "note": "ortofoto: poloha věže (v obrysu OSM chybí) a nižší střechy bočních lodí"}
+  ],
+  "note": "Zjednodušený model: střední loď se sedlovou střechou, nižší boční lodě s pultovými střechami, presbytář s 3/8 závěrem; poloha a velikost věže odhadnuté z ortofota a fotek, výška věže (34 m) odečtená z fotek."
+}
