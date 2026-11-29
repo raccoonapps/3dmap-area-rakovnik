@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "herds": [
+    {
+      "species": "horses",
+      "position": [13.70776, 50.11223],
+      "count": 5,
+      "radius_m": 40,
+      "note": "Výběh západně od stáje jezdeckého areálu Jižní ranč. Koně potvrdil provozovatel mapy, výběh, stáj a jízdárna jsou ověřené na ortofotu ČÚZK. Počet je ilustrační.",
+      "sources": [
+        {"url": "https://www.openstreetmap.org/way/1210706880", "license": "ODbL", "note": "jezdecký areál leisure=horse_riding"},
+        {"url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer", "license": "ČÚZK, uvedení zdroje", "note": "poloha výběhu ověřená na ortofotu"}
+      ]
+    }
+  ]
+}
