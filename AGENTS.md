@@ -10,18 +10,30 @@ souboru platí jen pro toto repo a mají přednost.
 ## Obsah
 
 - `package.json`: npm balíček (`name`, `version`, `dependencies` s knihovnami pluginů, `peerDependencies`) s hlavičkou mapy pod klíčem `3dmap` (id, contract, pořadí v mapě `order`, licence, odkaz na 2D izomapu Rakovníku). Verze je npm `version`, vydání je tag `vX.Y.Z`.
-- `manifest.json`: manifest oblasti pro `python -m pipeline.area`. Zatím centrum: 4 dlaždice (Husovo náměstí, staré
-  město, sídliště, nádraží), podoblasti `regions: auto` (nejvýš 5 dlaždic), terén z DMR 5G. Celá obec je 12 dlaždic:
-  geometrie `polygon` s hranicí obce Rakovník (OSM relace 442374, `api.openstreetmap.org/api/0.6/relation/442374/full.json`,
-  vnější prstenec zjednodušený na ~25 m, ODbL) a `buffer_m: 100`; přidat ji vedle dlaždic a pustit `run` (oblast se
-  jen zvětší).
+- `manifest.json`: manifest oblasti pro `python -m pipeline.area`. Celá obec: 12 dlaždic, 4 podoblasti (`regions: auto`,
+  nejvýš 5 dlaždic), terén z DMR 5G. Geometrie jsou původní 4 dlaždice centra (Husovo náměstí, staré město, sídliště,
+  nádraží) a `polygon` s hranicí obce Rakovník (OSM relace 442374, `api.openstreetmap.org/api/0.6/relation/442374/full.json`,
+  vnější prstenec zjednodušený na ~25 m, ODbL) s `buffer_m: 100`. Okrajová podoblast se zastávkami v Lišanech (sousední
+  obec) jízdní řád MHD nemá.
 - `map.json`: oblasti živého 3D a pohled; zapisuje ho `python -m pipeline.area add|run rakovnik`, ručně se needituje.
 - `area.json`: hlavička specialit. Další speciality (modely, stáda, povrchy, opravy terénu) přibudou jako soubory
   podle `docs/specials.md` v jádře.
 - `transit/pid.json`: MHD z GTFS Pražské integrované dopravy (autobusy, které oblastí jezdí, licence CC BY 4.0);
   připnutý snímek jízdního řádu `transit/data/pid.json`. Nový snímek (síť, ZIP ~50 MB):
   `python -m pipeline.specials fetch rakovnik pid`, do mapy bez nové přípravy scén `python -m pipeline.live3d.export --regions-only`.
-- Vlaky (R24, U12, U14…) zatím ne: osu trati umí vyrobit jen `tools/live3d/prepare_trains.py` pro Ústí–Liberec.
+- `trains/`: všechny vlaky, které Rakovníkem projedou (301 vlaků JR2027, všechny linky a dopravci), po jedné lince na
+  směr z nádraží (`scope: section`, bez `train_numbers`): `vychod` (trať 120 na Lužnou, kolej 5, od Rakovník zastávky), `zapad` (trať 161 přes Rakovník západ na Senomaty, kolej 2), `lubna`
+  (trať 162 na Lubnou, kolej 4), `chlum` (trať 174 na Chlum u Rakovníka, kolej 3) a `sever` (trať 126 na Chrášťany,
+  kolej 1 bez zastavovacího místa v OSM, `stop_position: false`). Linky na západ, do Lubné a na sever vjíždějí do mapy
+  na jejím okraji (vjezd s časem dopočteným z jízdního řádu). Vlak, který Rakovníkem projíždí z jednoho směru do
+  druhého, se v odjezdu předá lince, kam pokračuje. Všechny vlaky směru se kreslí po jeho hlavní koleji.
+  Podklady v `trains/data/`: `rakovnik-osm.json` (koleje a zastavovací místa z Overpass API, ODbL, otisk v receptech
+  `axis`), `<směr>-geometry.json` (osy) a `<směr>-cisjr.zip` (zprávy CZPTT z JR2026 a JR2027, platí 28. 11. 2026 – 11. 12. 2027, bez mimořádných změn
+  během roku, např. výluk).
+  Osy znovu (po novém zveřejnění mapy nebo změně receptu): `python -m pipeline.specials train-axis rakovnik <směr>`;
+  jízdní řád z JR<rok>.zip (víc ročních řádů opakováním `--annual`/`--url`): `python -m pipeline.specials train-source rakovnik <směr> --annual JR<rok>.zip --url …
+  --valid-from … --valid-to …` (návod `docs/specials.md` v jádře, oddíl Vlaky). Potřebuje jádro s úsekem linky,
+  receptem osy a víc linkami naráz v prohlížeči (větev `feat/trains-any-line`).
 
 ## Pro agenta: instalace
 

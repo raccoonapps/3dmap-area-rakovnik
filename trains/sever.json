@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "title": "Rakovník – Chrášťany (sever, trať 126)",
+  "line": "směr Chrášťany",
+  "scope": "section",
+  "source": {
+    "type": "czptt",
+    "file": "data/sever-cisjr.zip",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/"
+  },
+  "geometry": "data/sever-geometry.json",
+  "axis": {
+    "osm": [
+      {
+        "file": "data/rakovnik-osm.json",
+        "sha256": "51e502cccdc89d3ce733706bcb0d71da1c5aee89c06436e5702dff51c7001a7a",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:120];(way[\"railway\"=\"rail\"](50.06,13.63,50.155,13.79);node[\"public_transport\"=\"stop_position\"][\"train\"=\"yes\"](50.06,13.63,50.155,13.79););(._;>;);out;",
+        "fetched": "2026-11-28"
+      }
+    ],
+    "stations": [
+      {
+        "id": "CZ:76094",
+        "name": "Rakovník",
+        "osm_node": 10561777049,
+        "stop_position": false
+      },
+      {
+        "id": "CZ:55068",
+        "name": "Chrášťany",
+        "osm_node": 981387279
+      }
+    ],
+    "include_ways": [
+      434371254,
+      228958972
+    ],
+    "extension_m": [
+      35,
+      0
+    ]
+  },
+  "license": {
+    "attribution": "CIS JŘ; osa trati © přispěvatelé OpenStreetMap",
+    "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/",
+    "terms_note": "Jízdní řád z celostátního informačního systému (CZPTT, JR2026 a JR2027, bez změn během roku). Osa trati z OpenStreetMap (ODbL). Podmínky užití před zveřejněním ověřuje provozovatel mapy."
+  },
+  "sources": [
+    {
+      "url": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/",
+      "note": "zprávy CZPTT (JR2026 a JR2027) všech vlaků přes stanice osy; v Rakovníku tento směr stojí hlavně na koleji 1 (LocationSubsidiaryCode)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "note": "koleje a zastavovací místa stanic osy"
+    }
+  ],
+  "note": "Vlaky přes Chrášťany (U12 Louny, Most), vlak opouští mapu na severním okraji. Kolej 1 nemá v OSM zastavovací místo, stanice je uzel koleje u nástupiště (přechod 10561777049); koleje 434371254 a 228958972 jsou v OSM vedlejší (yard/siding). Všechny vlaky tohoto směru se kreslí po jedné koleji; vlak, který Rakovníkem projíždí do jiného směru, se v odjezdu předá jeho lince. Jízdní řád: JR2026 do 12. 12. 2026 a JR2027 do 11. 12. 2027, bez mimořádných změn během roku (výluky)."
+}
