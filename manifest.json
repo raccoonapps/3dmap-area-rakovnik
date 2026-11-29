@@ -158,7 +158,7 @@
   ],
   "regions": "auto",
   "max_region_tiles": 5,
-  "focus": [13.7335, 50.1037, 1.2],
+  "focus": [13.7335, 50.1037, 1.2, -1],
   "place": [13.733177, 50.103718],
   "sources": {
     "terrain": "dmr5g"
