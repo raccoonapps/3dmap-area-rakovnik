@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "Vysoká brána",
+  "position": [13.73187, 50.105884],
+  "rotation_deg": -25.5,
+  "base": {"mode": "terrain", "offset_m": 0},
+  "match": {"mode": "footprint"},
+  "clear_trees_radius_m": 10,
+  "shape": {
+    "type": "glb",
+    "file": "vysoka-brana.glb",
+    "footprint_m": [[-5.4, -8.0], [5.3, -8.0], [5.3, -7.4], [8.0, -7.4], [8.0, -3.0], [5.3, -3.0], [5.3, 1.8], [5.2, 1.8], [5.2, 8.6], [-6.0, 8.6], [-6.0, 1.8], [-5.4, 1.8]]
+  },
+  "references": [
+    {"url": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_01.JPG", "license": "CC BY-SA 3.0", "author": "Milan Zahn", "view": "celek od severu: předbraní s průjezdem, přístavek se schodištěm, strmá břidlicová střecha s vikýřem a dvěma makovicemi"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rak_Vysok%C3%A1_od_JZ_DSCN1399.JPG", "license": "CC BY-SA 3.0", "author": "Jan Sokol", "view": "celek od jihozápadu: režné kvádrové zdivo, kordonová římsa, hlavní římsa s chrliči, průjezd"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Vysok%C3%A1,_Vysok%C3%A1_br%C3%A1na.jpg", "license": "CC BY 4.0", "author": "ŠJů", "view": "jižní (městská) stěna zdola: průjezd, sloupec oken, přístavek na východě"},
+    {"url": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_02.JPG", "license": "CC BY-SA 3.0", "author": "Milan Zahn", "view": "jihozápadní nároží"}
+  ],
+  "sources": [
+    {"url": "https://cs.wikipedia.org/wiki/Vysok%C3%A1_br%C3%A1na", "license": "CC BY-SA 4.0", "note": "výška zdiva 31,3 m, se střechou 46 m; břidlicová střecha, schodiště na východní stěně, předbraní s cimbuřím na severu"},
+    {"url": "https://www.openstreetmap.org/relation/1592829", "license": "ODbL", "note": "poloha a obrys (zdroj cuzk:km): věž, předbraní s dvorkem a přístavek; height=46"}
+  ],
+  "note": "Zjednodušený model z hranolů: věž mírně ubíhá, střecha je valbová s krátkým hřebenem, okna a průjezdy jsou tmavé plochy na stěnách, bez textur."
+}
