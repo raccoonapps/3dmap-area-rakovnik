@@ -34,3 +34,7 @@ Jízdní řády © PID (ROPID), otevřená data pod licencí CC BY 4.0 (https://
 na oblast a vzorový týden. Vlaky z celostátního jízdního řádu CIS JŘ (CZPTT, https://portal.cisjr.cz/pub/draha/celostatni/szdc/),
 osa trati © přispěvatelé OpenStreetMap (ODbL). Hranice obce © přispěvatelé OpenStreetMap (ODbL). Terén, ortofoto a výšky staveb ČÚZK, budovy a silnice
 Overture Maps a OpenStreetMap; uvedení zdrojů ukazuje mapa v patičce.
+
+Složka `iso/` (vyrobí ji `tools/live3d/area_inputs.py rakovnik` v jádře): komíny, potrubí, přechody pro chodce,
+odbočovací pruhy, myčky aut a pravidla provozu (semafory, STOP, přednosti) © přispěvatelé OpenStreetMap (ODbL),
+zákazy vjezdu a odbočení z Overture Maps, barvy střech z ortofota ČÚZK (CC BY 4.0).
