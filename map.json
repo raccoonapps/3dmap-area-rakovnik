@@ -1,5 +1,6 @@
 {
  "schema_version": 1,
+ "streams": true,
  "live_3d": {
   "regions": [
    {
