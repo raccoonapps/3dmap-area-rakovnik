@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "name": "Vrchlického náměstí čp. 151 (pivovarská prodejna)",
+  "position": [
+    13.7304012,
+    50.1012119
+  ],
+  "rotation_deg": -12.7,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pivovarska-prodejna.glb",
+    "footprint_m": [
+      [
+        -11.11,
+        -12.4
+      ],
+      [
+        18.51,
+        -12.44
+      ],
+      [
+        18.47,
+        -3.06
+      ],
+      [
+        16.62,
+        -3.09
+      ],
+      [
+        16.59,
+        -0.94
+      ],
+      [
+        10.8,
+        -0.95
+      ],
+      [
+        10.79,
+        -0.41
+      ],
+      [
+        7.48,
+        -0.41
+      ],
+      [
+        7.49,
+        -0.96
+      ],
+      [
+        -2.49,
+        -0.98
+      ],
+      [
+        -3.47,
+        -1.72
+      ],
+      [
+        -3.46,
+        -2.55
+      ],
+      [
+        -4.77,
+        -2.56
+      ],
+      [
+        -4.88,
+        5.09
+      ],
+      [
+        0.31,
+        5.38
+      ],
+      [
+        0.31,
+        16.66
+      ],
+      [
+        -16.33,
+        16.66
+      ],
+      [
+        -16.27,
+        11.3
+      ],
+      [
+        -16.81,
+        11.27
+      ],
+      [
+        -16.72,
+        -11.92
+      ],
+      [
+        -11.16,
+        -11.9
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Vrchlick%C3%A9ho_n%C3%A1m._%C4%8Dp._151.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "nárožní třípodlažní dům se světlou fasádou a valbovou střechou z tašek, parkoviště před ním"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Vrchlick%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._151,_pivovarsk%C3%A1_prodejna.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "přízemí s výlohami a cedulí Pivovarská prodejna"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210858",
+      "license": "ODbL",
+      "note": "obrys budovy Vrchlického nám. čp. 151"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: hřeben ~16,3 m"
+    }
+  ],
+  "note": "Zjednodušený model: dvě křídla s valbou, okna jako plochy s rámy, přízemí s výlohami a cedulí."
+}
