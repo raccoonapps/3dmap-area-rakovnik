@@ -34,11 +34,9 @@ souboru platí jen pro toto repo a mají přednost.
   jízdní řád z JR<rok>.zip (víc ročních řádů opakováním `--annual`/`--url`): `python -m pipeline.specials train-source rakovnik <směr> --annual JR<rok>.zip --url …
   --valid-from … --valid-to …` (návod `docs/specials.md` v jádře, oddíl Vlaky). Potřebuje jádro s úsekem linky,
   receptem osy a víc linkami naráz v prohlížeči (větev `feat/trains-any-line`).
-- `webcams.json`: webkamery pro plugin Webkamery v jádře (`plugins/webcams/AGENTS.md`, #292): centrum (WebCamLive,
-  provoz United Networks; stránka kamery nabízí oficiální kód pro vložení snímku s odkazem zpět, proto snímek v kartě)
-  a Husovo náměstí (CBCNET; podmínky vložení nezveřejňuje, proto jen odkaz). Pohledy (poloha objektivu, výška, směr,
-  sklon, zorné pole, zkreslení) jsou kalibrace ze staré izomapy Rakovníka (27. 11. 2026). Dopravní kamery ŘSD na D6
-  leží mimo 3D oblast a jejich podmínky nejsou zveřejněné, v balíčku nejsou.
+- Webkamery Rakovníka (centrum, Husovo náměstí) jsou v pluginu Webkamery
+  ([raccoonapps/3dmap-plugin-webcams](https://github.com/raccoonapps/3dmap-plugin-webcams), `sources/cz.webcams/cameras.json`),
+  ne v balíčku: pluginy se po městech nenastavují.
 
 ## Pro agenta: instalace
 
