@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "name": "Odbavovací budova autobusového stanoviště",
+  "position": [
+    13.7336534,
+    50.1009432
+  ],
+  "rotation_deg": -16.9,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "odbavovaci-budova.glb",
+    "footprint_m": [
+      [
+        -1.09,
+        -2.42
+      ],
+      [
+        -2.26,
+        -2.43
+      ],
+      [
+        -6.97,
+        -2.49
+      ],
+      [
+        -6.93,
+        5.67
+      ],
+      [
+        -0.42,
+        5.73
+      ],
+      [
+        -0.39,
+        2.75
+      ],
+      [
+        4.85,
+        2.79
+      ],
+      [
+        6.89,
+        2.87
+      ],
+      [
+        7.03,
+        -5.4
+      ],
+      [
+        -1.04,
+        -5.38
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště,_budova_Transdev.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "jižní průčelí: přízemní budova s tmavě červenou valbovou střechou, zelená část s nápisem pid, bílá část Transdev, zápraží na červených sloupcích"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště,_severní_hrana_s_budovou_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "od západu: valbová střecha, bílá omítka, zápraží"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210830",
+      "license": "ODbL",
+      "note": "budova Autobusové nádraží (building=civic, 1 podlaží, valbová střecha, start_date 2007-10-22)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1328644102",
+      "license": "ODbL",
+      "note": "stříška zápraží v jihozápadním rohu (building=roof)"
+    },
+    {
+      "url": "https://openzu.cuzk.cz/opendata/DMP1G/",
+      "license": "CC BY 4.0",
+      "note": "DMP 1G (ČÚZK): výšky střech a hřebenů nad terénem"
+    }
+  ],
+  "note": "Okap 3 m a vrchol valby 5,2 m nad terénem podle laseru. Vikýř a nápisy nejsou modelované, okna jsou tmavé plochy."
+}
