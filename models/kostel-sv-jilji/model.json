@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "name": "Kostel svatého Jiljí",
+  "position": [
+    13.7098528,
+    50.1088632
+  ],
+  "rotation_deg": -15.9,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "kostel-sv-jilji.glb",
+    "footprint_m": [
+      [
+        0.41,
+        4.35
+      ],
+      [
+        -10.36,
+        4.43
+      ],
+      [
+        -10.4,
+        2.26
+      ],
+      [
+        -14.68,
+        2.25
+      ],
+      [
+        -14.58,
+        -2.28
+      ],
+      [
+        -10.31,
+        -2.36
+      ],
+      [
+        -10.3,
+        -4.33
+      ],
+      [
+        0.35,
+        -4.33
+      ],
+      [
+        0.36,
+        -3.29
+      ],
+      [
+        3.55,
+        -3.81
+      ],
+      [
+        3.59,
+        -3.13
+      ],
+      [
+        5.14,
+        -2.1
+      ],
+      [
+        5.7,
+        -2.35
+      ],
+      [
+        6.08,
+        -1.55
+      ],
+      [
+        5.52,
+        -1.28
+      ],
+      [
+        5.47,
+        1.4
+      ],
+      [
+        5.97,
+        1.69
+      ],
+      [
+        5.43,
+        2.44
+      ],
+      [
+        4.88,
+        2.14
+      ],
+      [
+        3.46,
+        3.07
+      ],
+      [
+        3.57,
+        3.65
+      ],
+      [
+        0.44,
+        3.45
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jilj%C3%AD_(Rakovn%C3%ADk)_pohled_z%C3%A1padn%C3%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kopecká Michaela",
+      "view": "západní štít lodi a nižší předsíň s valbovou střechou z červených tašek, nad štítem sanktusník se zelenošedou jehlicí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jilj%C3%AD_(Rakovn%C3%ADk)_pohled_ji%C5%BEn%C3%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kopecká Michaela",
+      "view": "bílá loď s lomenými okny a červenou taškovou střechou, sanktusník na hřebeni, hřbitovní zeď"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_2024-06-08_Kostel_svat%C3%A9ho_Jilj%C3%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Petr Kinšt",
+      "view": "loď a presbytář z boku, lomená okna, sanktusník"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Jilj%C3%AD_(Rakovn%C3%ADk)",
+      "license": "CC BY-SA 4.0",
+      "note": "gotický kostel na bývalém hřbitově"
+    },
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=26493/2-2709",
+      "note": "kulturní památka"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/111840482",
+      "license": "ODbL",
+      "note": "poloha a obrys (loď, polygonální presbytář, předsíň)"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: hřeben lodi ~11 m, sanktusník 14,5 m"
+    }
+  ],
+  "note": "Zjednodušený model: loď se sedlovou střechou, polygonální presbytář s valbou, předsíň, sanktusník; kružby oken a opěráky chybí."
+}

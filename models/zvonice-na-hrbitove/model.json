@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "name": "Dřevěná zvonice na hřbitově",
+  "position": [
+    13.7246204,
+    50.1070367
+  ],
+  "rotation_deg": 24.1,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "zvonice-na-hrbitove.glb",
+    "footprint_m": [
+      [
+        4.26,
+        -0.62
+      ],
+      [
+        2.15,
+        3.65
+      ],
+      [
+        -2.47,
+        3.65
+      ],
+      [
+        -4.26,
+        0.44
+      ],
+      [
+        -2.09,
+        -3.48
+      ],
+      [
+        2.42,
+        -3.67
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_h%C5%99bitov,_zvonice_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "šestiboká bílá podezdívka, strmá šindelová střecha, dřevěné zvonové patro se stříškou a jehlou"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_h%C5%99bitov,_zvonice_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "zvonice z druhé strany, lavička u podezdívky"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981807",
+      "license": "CC0",
+      "note": "dřevěná zvonice na hřbitově v Rakovníku"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114010542",
+      "license": "ODbL",
+      "note": "poloha a šestiboký obrys"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: vrchol ~12,5 m"
+    }
+  ],
+  "note": "Zjednodušený model: šestiboké těleso, šindel jako plochy, zvonová okna jako tmavé plochy."
+}
