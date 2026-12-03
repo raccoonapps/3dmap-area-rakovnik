@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "name": "Bývalá synagoga (Rabasova galerie)",
+  "position": [
+    13.7299678,
+    50.1060586
+  ],
+  "rotation_deg": -26.3,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "rabasova-galerie.glb",
+    "footprint_m": [
+      [
+        15.5,
+        -5.47
+      ],
+      [
+        15.46,
+        5.47
+      ],
+      [
+        -15.52,
+        5.48
+      ],
+      [
+        -15.45,
+        -5.47
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Synagoga_Rakovnik_9812.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kenhy",
+      "view": "shora z Vysoké brány: šedá valbová střecha s válcovou lucernou a bání uprostřed"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rabasova_galerie.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Valdemar",
+      "view": "okrová fasáda porostlá přísavníkem, obdélná okna v rámech, vstup s dřevěnými vraty, lucerna nad střechou"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SG_Rakovn%C3%ADk_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Czeva",
+      "view": "z ulice: dlouhá okrová budova, šedá střecha, lucerna s bání"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cs.wikipedia.org/wiki/Synagoga_v_Rakovn%C3%ADku",
+      "license": "CC BY-SA 4.0",
+      "note": "synagoga z 18. století, dnes Rabasova galerie"
+    },
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=47108/2-2723",
+      "note": "jednopatrová budova obdélného půdorysu, ze střechy vystupuje novodobá betonová válcová lucerna"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/16387311",
+      "license": "ODbL",
+      "note": "poloha a obrys"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: hřeben ~10,5 m"
+    }
+  ],
+  "note": "Zjednodušený model: obdélná budova s valbou, válcová lucerna s bání; přísavník na fasádě není."
+}

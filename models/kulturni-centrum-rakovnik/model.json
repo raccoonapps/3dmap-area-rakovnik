@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "name": "Kulturní centrum Rakovník",
+  "position": [
+    13.7308597,
+    50.1029227
+  ],
+  "rotation_deg": 78.6,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "kulturni-centrum-rakovnik.glb",
+    "footprint_m": [
+      [
+        -20.31,
+        -20.69
+      ],
+      [
+        9.46,
+        -20.59
+      ],
+      [
+        9.59,
+        3.08
+      ],
+      [
+        7.52,
+        3.07
+      ],
+      [
+        7.53,
+        8.53
+      ],
+      [
+        3.25,
+        8.58
+      ],
+      [
+        3.24,
+        9.02
+      ],
+      [
+        -20.31,
+        9.02
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Na_Seky%C5%99e_%C4%8Dp._2377,_kulturn%C3%AD_centrum.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "od jihovýchodu: oranžový trojpodlažní trakt s ocelovým rastrem před uličním průčelím, šikmý světlý pruh, ustupující přízemí se vstupy, na boku venkovní ocelová schodiště, vzadu vyšší šedý blok s kulatými okénky"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Na_Seky%C5%99e,_%C4%8Dp._144_a_2377,_Tylovo_divadlo_a_kulturn%C3%AD_centrum.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "z ulice Na Sekyře: uliční průčelí s rastrem a šikmým pruhem, vpravo navazuje Tylovo divadlo"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114121262",
+      "license": "ODbL",
+      "note": "poloha, obrys, název Kulturní centrum Rakovník, čp. 2377"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: hlavní trakt ~11,4 m, šedý blok na severu 14,5 m"
+    }
+  ],
+  "note": "Zjednodušený model: oranžový trakt s plochou střechou na ustupujícím přízemí, ocelový rastr a schodiště z tenkých kvádrů, šedý vyšší blok na severní straně."
+}

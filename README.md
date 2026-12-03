@@ -11,7 +11,7 @@ Nese jen vstupy města, žádný kód jádra ani hotové dlaždice:
 | `area.json` | hlavička specialit (modely, stáda, povrchy přibudou jako další soubory) |
 | `transit/pid.json` | MHD podle jízdních řádů PID (GTFS, CC BY 4.0) se snímkem v `transit/data/pid.json` |
 | `trains/*.json` | všechny vlaky přes Rakovník, linka na každý směr z nádraží (východ, západ, Lubná, Chlum, sever), podklady v `trains/data/` |
-| `models/*/` | vlastní 3D modely staveb podle fotek z Wikimedia Commons: radnice, kostel sv. Bartoloměje, Velká zvonice, Pražská a Vysoká brána, nádražní budova, autobusové stanoviště (přístřešky, dlážděné ostrůvky, označníky), odbavovací budova PID a obchody čp. 1867 s Bertíkovou cukrárnou |
+| `models/*/` | vlastní 3D modely staveb podle fotek z Wikimedia Commons: radnice, kostel sv. Bartoloměje, Velká zvonice, Pražská a Vysoká brána, nádražní budova, autobusové stanoviště (přístřešky, dlážděné ostrůvky, označníky), odbavovací budova PID a obchody čp. 1867 s Bertíkovou cukrárnou; kulturní stavby: Tylovo divadlo, Kulturní centrum, aquapark s tobogány, hudební pavilon v Čermákových sadech, sokolovna, muzeum T. G. Masaryka a bývalá synagoga (Rabasova galerie) |
 
 Návod pro agenta (instalace, použití, nová verze, kontrola) je v [AGENTS.md](AGENTS.md).
 
