@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "name": "Obchody u autobusového nádraží (Bertíkova cukrárna)",
+  "position": [
+    13.7332166,
+    50.10098
+  ],
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "obchody-autobusove-nadrazi.glb",
+    "footprint_m": [
+      [
+        -17.4,
+        -11.4
+      ],
+      [
+        17.8,
+        -11.4
+      ],
+      [
+        17.8,
+        7.3
+      ],
+      [
+        -17.4,
+        7.3
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_Autobus._nádraží_čp._1867,_obchody.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "jižní průčelí: přízemní řada obchodů (řeznictví, tabák, bufet, Bertíkova cukrárna) v hnědých rámech, uprostřed světle žluté patro s malými okny, terasa s cihlovou zídkou a černým zábradlím"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_čp._1867_a_2551,_obchody.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "z východu podél terasy: patro s malými okny, cihlová zídka se sloupky, vlevo S1 Center čp. 2551"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210583",
+      "license": "ODbL",
+      "note": "budova obchodů čp. 1867, Autobusové nádraží (building=civic, 1 podlaží, plochá střecha)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114210646",
+      "license": "ODbL",
+      "note": "terasa před obchody"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/6452849897",
+      "license": "ODbL",
+      "note": "Bertíkova cukrárna, Autobusové nádraží 1867 (amenity=cafe, zmrzlina a káva)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11194631549",
+      "license": "ODbL",
+      "note": "řeznictví Rabbit, Autobusové nádraží 1867"
+    },
+    {
+      "url": "https://openzu.cuzk.cz/opendata/DMP1G/",
+      "license": "CC BY 4.0",
+      "note": "DMP 1G (ČÚZK): výšky střech a hřebenů nad terénem"
+    }
+  ],
+  "note": "Přízemí 4,8 m s atikou, patro uprostřed do 7,1 m, terasa asi 1 m nad chodníkem (laser). Nápisy obchodů nejsou modelované, jsou jen světlé pásy nad výkladci."
+}

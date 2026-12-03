@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "name": "Nádražní budova Rakovník",
+  "position": [
+    13.7362795,
+    50.099344
+  ],
+  "rotation_deg": -20.4,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "nadrazni-budova.glb",
+    "footprint_m": [
+      [
+        -22.31,
+        -2.2
+      ],
+      [
+        -22.33,
+        9.83
+      ],
+      [
+        -11.34,
+        9.78
+      ],
+      [
+        -11.33,
+        8.39
+      ],
+      [
+        12.18,
+        8.29
+      ],
+      [
+        12.17,
+        9.67
+      ],
+      [
+        22.83,
+        9.61
+      ],
+      [
+        23.06,
+        -2.41
+      ],
+      [
+        35.15,
+        -2.3
+      ],
+      [
+        35.19,
+        -10.57
+      ],
+      [
+        31.2,
+        -10.54
+      ],
+      [
+        31.12,
+        -6.83
+      ],
+      [
+        23.15,
+        -6.88
+      ],
+      [
+        12.14,
+        -6.83
+      ],
+      [
+        -11.37,
+        -6.73
+      ],
+      [
+        -22.28,
+        -6.69
+      ],
+      [
+        -25.77,
+        -6.66
+      ],
+      [
+        -30.55,
+        -6.59
+      ],
+      [
+        -30.51,
+        -10.3
+      ],
+      [
+        -35.52,
+        -10.28
+      ],
+      [
+        -35.52,
+        -2.15
+      ],
+      [
+        -25.77,
+        -2.19
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_nádražní_budova,_z_ulice_ze_západní_strany.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "od ulice: okrová omítka, cihlově červené lizény a římsy, oblouková okna v přízemí, štít s oknem, nápis RAKOVNÍK, nízká bílá přístavba"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_nádražní_budova,_z_kolejiště.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "od kolejí: arkády v přízemí, nástupištní přístřešek na litinových sloupech, okna patra"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_nádražní_budova,_z_ulice_z_východní_strany.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "od východu: dvoupodlažní trakt s arkádami a koncový rizalit s plechovou střechou"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/73898545",
+      "license": "ODbL",
+      "note": "nádražní budova (building=train_station), obrys a natočení"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/309159746",
+      "license": "ODbL",
+      "note": "železniční stanice Rakovník (railway=station, Správa železnic, Q17749885)"
+    },
+    {
+      "url": "https://openzu.cuzk.cz/opendata/DMP1G/",
+      "license": "CC BY 4.0",
+      "note": "DMP 1G (ČÚZK): výšky střech a hřebenů nad terénem"
+    }
+  ],
+  "note": "Okap 10,4 m a hřebeny 14 m nad kolejištěm, přízemní přístavby 5,6 m a nástupištní přístřešek kolem 4,6 m podle laseru. Rizality na koncích mají příčnou sedlovou střechu. Štukové detaily jsou jen šambrány a římsy, okna jsou tmavé plochy."
+}

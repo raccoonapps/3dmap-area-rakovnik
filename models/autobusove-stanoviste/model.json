@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "name": "Autobusové stanoviště Rakovník",
+  "position": [
+    13.7340781,
+    50.1005643
+  ],
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "autobusove-stanoviste.glb",
+    "footprint_m": [
+      [
+        30.38,
+        -49.09
+      ],
+      [
+        56.05,
+        -32.25
+      ],
+      [
+        61.03,
+        -17.9
+      ],
+      [
+        67.02,
+        6.77
+      ],
+      [
+        47.91,
+        36.0
+      ],
+      [
+        -17.02,
+        36.16
+      ],
+      [
+        -23.42,
+        35.64
+      ],
+      [
+        -31.84,
+        33.31
+      ],
+      [
+        -53.47,
+        7.52
+      ],
+      [
+        -56.45,
+        -7.05
+      ],
+      [
+        -50.64,
+        -14.0
+      ],
+      [
+        -30.22,
+        -23.63
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště_(10).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "severní ostrůvek ze západu: prosklené přístřešky s modrou čelní hranou střechy, označníky stání 13–17 (modrá tabule s bílým rámem a číslem, bílý jízdní řád), černé koše, dlažba v okrové barvě"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště_(03).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "stanoviště od východu: dlážděná plocha, řady přístřešků na ostrůvcích"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště,_stání_4_-_6,_značky.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "detail označníků: šedý čtyřhranný sloupek, tabule s číslem stání, pod ní tabulka RAKOVNÍK, AUT.ST."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovník,_autobusové_stanoviště.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "vjezd od západu: ostrůvky s přístřešky a obrubníky"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114028273",
+      "license": "ODbL",
+      "note": "autobusové stanoviště Rakovník, aut. st. (amenity=bus_station)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/11822002",
+      "license": "ODbL",
+      "note": "stop_area: 25 stání (highway=bus_stop, local_ref 1–25), nástupní hrany (public_transport=platform) a 23 přístřešků (amenity=shelter, shelter_type=public_transport)"
+    }
+  ],
+  "note": "Obrysy přístřešků, nástupní hrany a polohy označníků z OSM. Ostrůvek je nástupní hrana rozšířená o přístřešky; v OSM jsou plochy ostrůvků zapsané jako tráva (landuse=grass), fotky ukazují dlažbu. Obrubník 20 cm, přístřešky 2,6 m. Terén stanoviště je rovina proložená výškami přístřešků ze zveřejněné mapy (odchylka do 0,3 m)."
+}
