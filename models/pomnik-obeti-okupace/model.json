@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Pomník obětí okupace 1939–1945",
+  "position": [
+    13.7339476,
+    50.1039952
+  ],
+  "rotation_deg": -239.2,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pomnik-obeti-okupace.glb",
+    "footprint_m": [
+      [
+        -1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_ob%C4%9Bt%C3%AD_okupace_1939-45_na_%C5%BDi%C5%BEkov%C4%9B_n%C3%A1m%C4%9Bst%C3%AD_v_Rakovn%C3%ADku_(Q104981813)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "kamenná stéla na soklu na trávníku před zdí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_ob%C4%9Bt%C3%AD_okupace_1939-45_na_%C5%BDi%C5%BEkov%C4%9B_n%C3%A1m%C4%9Bst%C3%AD_v_Rakovn%C3%ADku_(Q104981813)_02.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "bronzová deska hasičského sboru se jmény na stéle"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981813",
+      "license": "CC0",
+      "note": "pomník obětí okupace 1939–1945 na Žižkově náměstí"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11486962375",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, líc natočený k nejbližší ulici. Postavy jsou rotační tělesa, ne portréty."
+}

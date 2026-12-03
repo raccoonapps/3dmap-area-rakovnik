@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Sisyfos (Sysifovo úsilí)",
+  "position": [
+    13.7328651,
+    50.1046871
+  ],
+  "rotation_deg": 42.4,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "sisyfos.glb",
+    "footprint_m": [
+      [
+        -1.5,
+        -1.5
+      ],
+      [
+        1.5,
+        -1.5
+      ],
+      [
+        1.5,
+        1.5
+      ],
+      [
+        -1.5,
+        1.5
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Socha_Sisyfos_v_Martinovsk%C3%A9ho_ulici_v_Rakovn%C3%ADku_(Q104981811)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "velká kamenná koule na zídce z lomového kamene, ocelové tyče"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sisyfos_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hedvika Šimková",
+      "view": "koule na zídce u schodů, za ní plot a budova"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981811",
+      "license": "CC0",
+      "note": "socha Sisyfos v Martinovského ulici"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11173451214",
+      "license": "ODbL",
+      "note": "poloha, název Sysifovo úsilí"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, líc natočený k nejbližší ulici. Postavy jsou rotační tělesa, ne portréty."
+}

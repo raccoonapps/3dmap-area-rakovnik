@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Pomník Františka Palackého",
+  "position": [
+    13.7332406,
+    50.1034261
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pomnik-palackeho.glb",
+    "footprint_m": [
+      [
+        -2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_park_za_kostelem,_pomn%C3%ADk_Franti%C5%A1ka_Palack%C3%A9ho.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "skalka z balvanů, vztyčený tmavý kámen s kulatým medailonem, keře kolem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Franti%C5%A1ka_Palack%C3%A9ho_v_parku_u_kostela_svat%C3%A9ho_Bartolom%C4%9Bje_v_Rakovn%C3%ADku_(Q104981814)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "pomník mezi keři u kostela, kámen s medailonem a balvany"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981814",
+      "license": "CC0",
+      "note": "pomník Františka Palackého v parku u kostela sv. Bartoloměje"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11173451217",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "name": "Sloup se sochou Panny Marie Bolestné",
+  "position": [
+    13.715449,
+    50.1048875
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "sloup-panny-marie-bolestne.glb",
+    "footprint_m": [
+      [
+        -1.2,
+        -1.2
+      ],
+      [
+        1.2,
+        -1.2
+      ],
+      [
+        1.2,
+        1.2
+      ],
+      [
+        -1.2,
+        1.2
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sloup_Panny_Marie_Bolestn%C3%A9_u_%C4%8Cern%C3%A9ho_potoka_v_Rakovn%C3%ADku_(Q38091045)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "sloup v zahradě u potoka: podstavec, štíhlý sloup se sochou nahoře"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_sloup_se_sochou_Panny_Marie.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sovicka169",
+      "view": "pískovcový sloup s hlavicí a sochou Bolestné, podstavec s kartuší"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=35426/2-2725",
+      "note": "barokní kamenný sloup s toskánskou hlavicí se sochou Bolestné Panny Marie na hranolovém podstavci"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/10228574156",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}
