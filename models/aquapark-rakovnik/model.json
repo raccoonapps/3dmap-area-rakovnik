@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "name": "Aquapark Rakovník (Aquaprak)",
+  "position": [
+    13.7364953,
+    50.1004208
+  ],
+  "rotation_deg": -21.0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "aquapark-rakovnik.glb",
+    "footprint_m": [
+      [
+        -33.9,
+        -1.85
+      ],
+      [
+        -33.91,
+        -29.53
+      ],
+      [
+        17.39,
+        -29.53
+      ],
+      [
+        20.88,
+        -29.11
+      ],
+      [
+        20.08,
+        11.75
+      ],
+      [
+        16.27,
+        11.75
+      ],
+      [
+        16.17,
+        17.02
+      ],
+      [
+        7.84,
+        16.91
+      ],
+      [
+        7.87,
+        11.61
+      ],
+      [
+        7.27,
+        11.52
+      ],
+      [
+        -23.15,
+        11.22
+      ],
+      [
+        -22.86,
+        -1.79
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_aquapark_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "věž s dřevěným obkladem a velkou prosklenou stěnou, kolem ní červený a světle modrý tobogán na ocelových sloupech, nízká hala ze světlých panelů"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_aquapark_(04).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "z parkoviště: bílá věž s prosklením, dlouhá nízká hala, modrý tobogán podél fasády"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_aquapark,_modr%C3%BD_tobog%C3%A1n.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "světle modrý tobogán se smyčkou na sloupu, hala ze šedobílých panelů s pásem oken"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_aquapark_a_sportovn%C3%AD_hala.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "vstup: nízká hala s nápisem aquaprak, schodiště, vpravo zelená sportovní hala"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/467792465",
+      "license": "ODbL",
+      "note": "poloha, obrys, název Aquaprak"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: nízká hala 8,2 m, bazénová hala 13,7 m, nejvyšší místo 17,2 m"
+    }
+  ],
+  "note": "Zjednodušený model: hala z obrysu OSM, vyšší bazénová hala, věž 6 × 6,5 m s prosklením (poloha věže odhadnutá z laseru a fotek), tobogány jako trubky po šroubovicích, jejich trasa je přibližná."
+}

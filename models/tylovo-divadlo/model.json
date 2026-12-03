@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "name": "Tylovo divadlo",
+  "position": [
+    13.7313337,
+    50.1028266
+  ],
+  "rotation_deg": -11.4,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "tylovo-divadlo.glb",
+    "footprint_m": [
+      [
+        12.87,
+        -20.14
+      ],
+      [
+        12.67,
+        12.24
+      ],
+      [
+        -14.3,
+        13.29
+      ],
+      [
+        -14.17,
+        -19.62
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Tylovo_divadlo_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "od křižovatky: mátová fasáda, dvě křídla s valbovými střechami z hnědých tašek, uprostřed vstup s balkonem a nápisem TYLOVO DIVADLO, vlevo Divadelní restaurace se zaslepenými okny v patře, vpravo Divadelní bar, oranžové rámy oken, za střechami bílé provaziště"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Na_Seky%C5%99e,_%C4%8Dp._144_a_2377,_Tylovo_divadlo_a_kulturn%C3%AD_centrum.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "z ulice Na Sekyře: levé křídlo divadla s nápisem Divadelní restaurace, šedozelený sokl, vlevo navazuje kulturní centrum"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Na_Seky%C5%99e,_%C4%8Dp._144,_Tylovo_divadlo.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "průčelí divadla z ulice Na Sekyře"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=11646/2-2767",
+      "note": "kulturní památka Tylovo divadlo – Lidový dům, dvoutraktová budova průčelím do ulice Na Sekyře"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/6901220",
+      "license": "ODbL",
+      "note": "poloha a obrys dvou dílů budovy"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: provaziště 16,3 m, křídla a zadní trakt 8–11 m"
+    }
+  ],
+  "note": "Zjednodušený model: dvě křídla s valbou, vstupní trakt s balkonem a nápisy, bílé provaziště a nižší zadní trakt s plochou střechou; okna jako tmavé plochy s rámy."
+}

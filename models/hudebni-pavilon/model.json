@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "name": "Hudební pavilon v Čermákových sadech",
+  "position": [
+    13.7366799,
+    50.1016434
+  ],
+  "rotation_deg": 0.0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "hudebni-pavilon.glb",
+    "footprint_m": [
+      [
+        1.44,
+        4.84
+      ],
+      [
+        -1.87,
+        4.68
+      ],
+      [
+        -4.31,
+        2.41
+      ],
+      [
+        -4.78,
+        -0.75
+      ],
+      [
+        -3.33,
+        -3.43
+      ],
+      [
+        -2.06,
+        -4.29
+      ],
+      [
+        0.96,
+        -4.67
+      ],
+      [
+        2.4,
+        -4.14
+      ],
+      [
+        4.46,
+        -1.89
+      ],
+      [
+        4.78,
+        1.28
+      ],
+      [
+        4.11,
+        2.84
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_%C4%8Cerm%C3%A1kovy_sady,_hudebn%C3%AD_pavilon.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "osmiboký pavilon: krémové sloupy na nízké podezdívce, tmavě zelené zábradlí, zelená měděná kuželová střecha s lucernou"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_%C4%8Cerm%C3%A1kovy_sady,_hudebn%C3%AD_pavilon_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "pavilon z jiné strany: schody do pavilonu, světlý podhled střechy"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/628408232",
+      "license": "ODbL",
+      "note": "poloha a kruhový obrys (Hudební amfiteátr)"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q134723637",
+      "license": "CC0",
+      "note": "hudební pavilon v Čermákových sadech"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: vrchol ~8,3 m"
+    }
+  ],
+  "note": "Zjednodušený model: podezdívka, osm sloupů, zábradlí mezi nimi kromě vstupu, kuželová střecha s lucernou."
+}
