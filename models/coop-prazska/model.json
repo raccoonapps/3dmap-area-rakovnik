@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "name": "Prodejna Coop, Pražská",
+  "position": [
+    13.7350836,
+    50.1030703
+  ],
+  "rotation_deg": -26.4,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "coop-prazska.glb",
+    "footprint_m": [
+      [
+        18.6,
+        14.31
+      ],
+      [
+        -18.85,
+        14.31
+      ],
+      [
+        -18.99,
+        -8.01
+      ],
+      [
+        -12.46,
+        -8.01
+      ],
+      [
+        -12.32,
+        -5.63
+      ],
+      [
+        12.59,
+        -5.47
+      ],
+      [
+        12.56,
+        -0.76
+      ],
+      [
+        18.89,
+        -0.69
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_%C4%8Dp._2327,_prodejna_Coop.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "šedá přízemní hala s modrošedým soklem, oranžové logo coop na stěně, parkoviště, malba raka na boční stěně"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_%C4%8Dp._2327,_prodejna_Coop,_rak_na_zdi.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "detail malby raka s cedulí Vítejte v Coopu na šedé stěně"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/11173440689",
+      "license": "ODbL",
+      "note": "prodejna Coop (shop=convenience)"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114125834",
+      "license": "ODbL",
+      "note": "obrys budovy Pražská čp. 2327"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: výška 6,6 m"
+    }
+  ],
+  "note": "Zjednodušený model: hala z obrysu OSM, sokl, cedule s nápisem COOP; malba raka jen jako oranžová plocha."
+}
