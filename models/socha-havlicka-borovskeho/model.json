@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Socha Karla Havlíčka Borovského",
+  "position": [
+    13.7247012,
+    50.1055159
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "socha-havlicka-borovskeho.glb",
+    "footprint_m": [
+      [
+        -1.2,
+        -1.2
+      ],
+      [
+        1.2,
+        -1.2
+      ],
+      [
+        1.2,
+        1.2
+      ],
+      [
+        -1.2,
+        1.2
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Sixtovo_n%C3%A1m%C4%9Bst%C3%AD,_socha_Karla_Havl%C3%AD%C4%8Dka_Borovsk%C3%A9ho.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "bronzová stojící postava na vysokém tmavém podstavci před budovou soudu"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Sixtovo_n%C3%A1m%C4%9Bst%C3%AD,_socha_Karla_Havl%C3%AD%C4%8Dka_Borovsk%C3%A9ho_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "socha zblízka, plášť, tmavý kamenný podstavec"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981800",
+      "license": "CC0",
+      "note": "pomník Karla Havlíčka Borovského u budovy soudu"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11187482869",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

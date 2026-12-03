@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Socha T. G. Masaryka",
+  "position": [
+    13.7330527,
+    50.1029449
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "socha-tgm.glb",
+    "footprint_m": [
+      [
+        -2.2,
+        -2.2
+      ],
+      [
+        2.2,
+        -2.2
+      ],
+      [
+        2.2,
+        2.2
+      ],
+      [
+        -2.2,
+        2.2
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_park_za_kostelem,_socha_T._G._Masaryka.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "bronzová stojící postava v plášti na světlém kamenném podstavci, nízká plošina"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_park_za_kostelem,_socha_T._G._Masaryka_a_sokolovna.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "socha zezadu před sokolovnou"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q66564617",
+      "license": "CC0",
+      "note": "socha prezidenta Tomáše G. Masaryka v parku za kostelem"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5932706898",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

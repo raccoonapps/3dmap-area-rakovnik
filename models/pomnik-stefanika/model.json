@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Pomník M. R. Štefánika",
+  "position": [
+    13.7072671,
+    50.1094148
+  ],
+  "rotation_deg": -83.9,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pomnik-stefanika.glb",
+    "footprint_m": [
+      [
+        -2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Milana_Rastislava_%C5%A0tef%C3%A1nika_v_ulici_Dukelsk%C3%BDch_hrdin%C5%AF_v_Rakovn%C3%ADku_(Q104981796)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "stěna ze šedých žulových kvádrů s portrétem, kruhová dlážděná plocha, květiny"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Milana_Rastislava_%C5%A0tef%C3%A1nika_v_ulici_Dukelsk%C3%BDch_hrdin%C5%AF_v_Rakovn%C3%ADku_(Q104981796)_02.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "detail: kvádry, fotografie generála, deska se jménem na kamenném soklu"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981796",
+      "license": "CC0",
+      "note": "pomník M. R. Štefánika v ulici Dukelských hrdinů"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/9612969560",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, líc natočený k nejbližší ulici. Postavy jsou rotační tělesa, ne portréty."
+}

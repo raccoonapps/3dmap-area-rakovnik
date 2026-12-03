@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Busta Antonína Dvořáka",
+  "position": [
+    13.7333556,
+    50.1031898
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "busta-dvoraka.glb",
+    "footprint_m": [
+      [
+        -0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        0.8
+      ],
+      [
+        -0.8,
+        0.8
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_park_za_kostelem,_busta_Anton%C3%ADna_Dvo%C5%99%C3%A1ka.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "bronzová busta na světlém kamenném hranolu v parku"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_park_za_kostelem,_busta_Anton%C3%ADna_Dvo%C5%99%C3%A1ka_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "busta zblízka, žulový hranol s nápisem"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981817",
+      "license": "CC0",
+      "note": "pomník Antonína Dvořáka v parku u kostela sv. Bartoloměje"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11173451218",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

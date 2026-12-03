@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "name": "Mariánský sloup",
+  "position": [
+    13.7310808,
+    50.104031
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "mariansky-sloup.glb",
+    "footprint_m": [
+      [
+        -5.0,
+        -5.0
+      ],
+      [
+        5.0,
+        -5.0
+      ],
+      [
+        5.0,
+        5.0
+      ],
+      [
+        -5.0,
+        5.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rak_sloup_a_n%C3%A1m_DSCN1404.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Jan Sokol",
+      "view": "celý sloup z náměstí: stupňovitý podstavec s volutovými konzolami a čtyřmi sochami světců, sloup s obláčky, socha Madony nahoře, patníky kolem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_mari%C3%A1nsk%C3%BD_sloup_a_kostel.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "sloup uprostřed východní části náměstí, za ním kostel sv. Bartoloměje"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cs.wikipedia.org/wiki/Mari%C3%A1nsk%C3%BD_sloup_(Rakovn%C3%ADk)",
+      "license": "CC BY-SA 4.0",
+      "note": "sloup z roku 1749, celkem 12 m, třímetrový podstavec, čtyři sochy na volutových konzolách, Panna Maria s Ježíškem, patníky s řetězy"
+    },
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=13972/2-2724",
+      "note": "kulturní památka Sousoší Panny Marie"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1323355335",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, výška 12 m podle cs.wiki. Postavy jsou rotační tělesa, ne portréty."
+}

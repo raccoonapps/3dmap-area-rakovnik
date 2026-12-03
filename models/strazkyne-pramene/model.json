@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Strážkyně pramene",
+  "position": [
+    13.7314957,
+    50.1050383
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "strazkyne-pramene.glb",
+    "footprint_m": [
+      [
+        -0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        0.8
+      ],
+      [
+        -0.8,
+        0.8
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Socha_%C5%BEeny_na_p%C3%ADtku_v_Masn%C3%A9_ulici_v_Rakovn%C3%ADku_(Q104981810)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "žulový hranol pítka, na něm štíhlá tmavá sedící postava, dlážděné prostranství"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_socha_na_p%C3%ADtku.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "socha s dlouhými končetinami na hranolu zblízka"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981810",
+      "license": "CC0",
+      "note": "socha ženy na pítku v Masné ulici"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11173451215",
+      "license": "ODbL",
+      "note": "poloha, socha sedící ženy s dlouhými prsty"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

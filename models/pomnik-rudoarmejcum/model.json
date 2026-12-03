@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Pomník padlým rudoarmějcům",
+  "position": [
+    13.7241,
+    50.108428
+  ],
+  "rotation_deg": -253.0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pomnik-rudoarmejcum.glb",
+    "footprint_m": [
+      [
+        -2.5,
+        -2.5
+      ],
+      [
+        2.5,
+        -2.5
+      ],
+      [
+        2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_padl%C3%BDm_rudoarm%C4%9Bjc%C5%AFm_v_Rakovn%C3%ADku_(Q104981802)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "růžový obelisk s hvězdou na hřbitově, před ním hroby s deskami"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_padl%C3%BDm_rudoarm%C4%9Bjc%C5%AFm_v_Rakovn%C3%ADku_(Q104981802)_02.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "obelisk zblízka: hvězda, nápis Hrdinům Rudé armády, deska v soklu"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981802",
+      "license": "CC0",
+      "note": "pomník padlým rudoarmějcům na hřbitově"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13482653459",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, líc natočený k nejbližší ulici. Postavy jsou rotační tělesa, ne portréty."
+}

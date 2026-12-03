@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Busta Bedřicha Smetany",
+  "position": [
+    13.7338436,
+    50.102454
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "busta-smetany.glb",
+    "footprint_m": [
+      [
+        -0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        -0.8
+      ],
+      [
+        0.8,
+        0.8
+      ],
+      [
+        -0.8,
+        0.8
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Bed%C5%99icha_Smetany_v_%C4%8Cerm%C3%A1kov%C3%BDch_sadech_v_Rakovn%C3%ADku_(Q104981818)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "bronzová busta na kamenném hranolu v Čermákových sadech"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_%C4%8Cerm%C3%A1kovy_sady,_busta_Bed%C5%99icha_Smetany.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "busta na hranolu mezi keři"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981818",
+      "license": "CC0",
+      "note": "pomník Bedřicha Smetany v Čermákových sadech"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11486926144",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "name": "Socha svatého Vojtěcha",
+  "position": [
+    13.733745,
+    50.109542
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "socha-sv-vojtecha.glb",
+    "footprint_m": [
+      [
+        -1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_socha_svat%C3%A9ho_Vojt%C4%9Bcha.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sovicka169",
+      "view": "pískovcová socha světce v rouchu na hranolovém podstavci s nápisem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Socha_svat%C3%A9ho_Vojt%C4%9Bcha_v_Rakovn%C3%ADku_(Q104981823)_01.jpg",
+      "license": "CC0",
+      "author": "admin",
+      "view": "socha v parku Jamka mezi stromy, podstavec s nápisovou deskou"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=10050/2-4287",
+      "note": "kamenná socha datovaná 1844, mírně kónický hranolový podstavec s nápisem; od roku 2008 v horní části parku Jamka"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/13544151750",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií. Postavy jsou rotační tělesa, ne portréty."
+}

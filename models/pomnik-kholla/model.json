@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "Pomník generála Josefa Kholla",
+  "position": [
+    13.7205407,
+    50.1030374
+  ],
+  "rotation_deg": -265.2,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "pomnik-kholla.glb",
+    "footprint_m": [
+      [
+        -2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Josefa_Kholla_v_ulici_Josefa_Kholla_v_Rakovn%C3%ADku_(Q104981797)_01.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "betonový rám, uvnitř reliéf z okrových keramických dílců"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Josefa_Kholla_v_ulici_Josefa_Kholla_v_Rakovn%C3%ADku_(Q104981797)_02.jpg",
+      "license": "CC0",
+      "author": "Barocco",
+      "view": "detail reliéfu: stylizovaný voják s puškou, červené plochy, nápisová deska"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q104981797",
+      "license": "CC0",
+      "note": "pomník Josefa Kholla v ulici Josefa Kholla"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/11185897608",
+      "license": "ODbL",
+      "note": "poloha"
+    }
+  ],
+  "note": "Zjednodušený model; rozměry odhadnuté z fotografií, líc natočený k nejbližší ulici. Postavy jsou rotační tělesa, ne portréty."
+}
