@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "name": "Kostel Nejsvětější Trojice",
+  "position": [
+    13.7242421,
+    50.1070385
+  ],
+  "rotation_deg": -12.2,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "kostel-nejsvetejsi-trojice.glb",
+    "footprint_m": [
+      [
+        -6.37,
+        -6.18
+      ],
+      [
+        -5.43,
+        -6.18
+      ],
+      [
+        -5.43,
+        -5.73
+      ],
+      [
+        -1.53,
+        -5.73
+      ],
+      [
+        -1.53,
+        -6.18
+      ],
+      [
+        -0.61,
+        -6.19
+      ],
+      [
+        -0.61,
+        -5.73
+      ],
+      [
+        3.01,
+        -5.72
+      ],
+      [
+        3.0,
+        -6.19
+      ],
+      [
+        3.93,
+        -6.19
+      ],
+      [
+        3.93,
+        -5.73
+      ],
+      [
+        7.57,
+        -5.72
+      ],
+      [
+        7.56,
+        -6.19
+      ],
+      [
+        8.49,
+        -6.19
+      ],
+      [
+        10.37,
+        -3.07
+      ],
+      [
+        10.78,
+        -3.28
+      ],
+      [
+        11.2,
+        -2.45
+      ],
+      [
+        10.78,
+        -2.24
+      ],
+      [
+        10.83,
+        0.73
+      ],
+      [
+        11.23,
+        0.92
+      ],
+      [
+        10.82,
+        1.8
+      ],
+      [
+        10.41,
+        1.61
+      ],
+      [
+        8.21,
+        4.16
+      ],
+      [
+        8.22,
+        4.63
+      ],
+      [
+        7.3,
+        4.64
+      ],
+      [
+        7.29,
+        4.18
+      ],
+      [
+        3.62,
+        4.23
+      ],
+      [
+        3.63,
+        4.68
+      ],
+      [
+        2.7,
+        4.69
+      ],
+      [
+        2.7,
+        4.24
+      ],
+      [
+        -0.94,
+        4.29
+      ],
+      [
+        -0.93,
+        4.74
+      ],
+      [
+        -1.86,
+        4.75
+      ],
+      [
+        -1.87,
+        4.3
+      ],
+      [
+        -5.84,
+        4.35
+      ],
+      [
+        -5.82,
+        4.8
+      ],
+      [
+        -6.73,
+        4.81
+      ],
+      [
+        -7.06,
+        4.37
+      ],
+      [
+        -7.06,
+        5.71
+      ],
+      [
+        -7.99,
+        6.72
+      ],
+      [
+        -9.21,
+        6.79
+      ],
+      [
+        -10.23,
+        6.0
+      ],
+      [
+        -10.22,
+        4.26
+      ],
+      [
+        -10.55,
+        4.72
+      ],
+      [
+        -11.75,
+        4.63
+      ],
+      [
+        -11.73,
+        -6.19
+      ],
+      [
+        -10.42,
+        -6.18
+      ],
+      [
+        -10.42,
+        -5.72
+      ],
+      [
+        -6.38,
+        -5.73
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_kostel_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "H2k4",
+      "view": "jižní bok: bílá loď, okrové opěráky, lomená okna, oranžová tašková střecha, sanktusník, polygonální závěr"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_h%C5%99bitov,_kostel_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "závěr kostela s valbou a sanktusník se štíhlou jehlicí nad hřbitovem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_h%C5%99bitov,_kostel_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_a_zvonice.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "kostel a dřevěná zvonice na hřbitově"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cs.wikipedia.org/wiki/Kostel_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_(Rakovn%C3%ADk)",
+      "license": "CC BY-SA 4.0",
+      "note": "hřbitovní kostel"
+    },
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=15258/2-2710",
+      "note": "kulturní památka, areál hřbitova"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114010689",
+      "license": "ODbL",
+      "note": "poloha a obrys s opěráky, závěrem a schodišťovou věžičkou"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: hřeben ~14,6 m, sanktusník 19,4 m"
+    }
+  ],
+  "note": "Zjednodušený model: loď se sedlovou střechou, polygonální závěr, opěráky, válcová schodišťová věžička a sanktusník."
+}

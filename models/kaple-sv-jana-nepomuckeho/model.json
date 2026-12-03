@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "name": "Kaple svatého Jana Nepomuckého",
+  "position": [
+    13.7397041,
+    50.101707
+  ],
+  "rotation_deg": 61.7,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "kaple-sv-jana-nepomuckeho.glb",
+    "footprint_m": [
+      [
+        3.1,
+        0.17
+      ],
+      [
+        2.01,
+        2.19
+      ],
+      [
+        -1.82,
+        2.19
+      ],
+      [
+        -3.11,
+        0.06
+      ],
+      [
+        -1.74,
+        -2.23
+      ],
+      [
+        1.58,
+        -2.39
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_Wintrovo_n%C3%A1m.,_kaple_sv._Jana_Nepomuck%C3%A9ho.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "vstupní stěna s půlkruhovým portálem a dřevěnými dveřmi, plochý štít s křížkem, bílé plochy v okrových rámech"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_Wintrovo_n%C3%A1m.,_kaple_sv._Jana_Nepomuck%C3%A9ho_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "boční stěny šestiboké kaple, tmavá střecha"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=45050/2-3093",
+      "note": "kaple z roku 1851, šestiboká, s plochým štítem nad vstupem"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/332141796",
+      "license": "ODbL",
+      "note": "poloha a šestiboký obrys"
+    }
+  ],
+  "note": "Zjednodušený model; laser tu chybí, výšky odhadnuté z fotek (okap 4,8 m, štít 7,2 m). Strana vstupu podle fotek k ulici Františka Diepolta – ověřit."
+}

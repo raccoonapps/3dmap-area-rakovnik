@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "name": "Letecký hangár",
+  "position": [
+    13.6902063,
+    50.0968029
+  ],
+  "rotation_deg": -73.0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "letecky-hangar.glb",
+    "footprint_m": [
+      [
+        -15.25,
+        13.28
+      ],
+      [
+        -15.18,
+        -13.28
+      ],
+      [
+        15.26,
+        -13.28
+      ],
+      [
+        15.18,
+        13.28
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Leteck%C3%BD_hang%C3%A1r_Rakovn%C3%ADk_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hedvika Šimková",
+      "view": "čelo hangáru: segmentová střecha z tmavého dřeva, široká dřevěná vrata, světlé zděné boky"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Leteck%C3%BD_hang%C3%A1r_Rakovn%C3%ADk_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hedvika Šimková",
+      "view": "otevřená vrata, letadla uvnitř"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_leteck%C3%BD_hang%C3%A1r.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sovicka169",
+      "view": "boční stěna z režného zdiva s okny, zelená zaoblená střecha"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cs.wikipedia.org/wiki/Leteck%C3%BD_hang%C3%A1r_(Rakovn%C3%ADk)",
+      "license": "CC BY-SA 4.0",
+      "note": "hangár z let 1949–1955 s lamelovou střechou"
+    },
+    {
+      "url": "https://pamatkovykatalog.cz/uskp/podle-relevance/1/seznam?uskp=104838",
+      "note": "hala se zděnými stěnami, širokými vraty a segmentově zaoblenou střechou dřevěné lamelové konstrukce"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/289046406",
+      "license": "ODbL",
+      "note": "poloha a obrys"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G: vrchol oblouku ~9,2 m, hřeben podél delší osy"
+    }
+  ],
+  "note": "Zjednodušený model: hala s obloukovou střechou, vrata na západním čele (k letištní ploše), okna v bocích."
+}
