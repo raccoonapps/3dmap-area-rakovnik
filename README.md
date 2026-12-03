@@ -39,3 +39,6 @@ Overture Maps a OpenStreetMap; uvedení zdrojů ukazuje mapa v patičce.
 Složka `iso/` (vyrobí ji `tools/live3d/area_inputs.py rakovnik` v jádře): komíny, potrubí, přechody pro chodce,
 odbočovací pruhy, myčky aut a pravidla provozu (semafory, STOP, přednosti) © přispěvatelé OpenStreetMap (ODbL),
 zákazy vjezdu a odbočení z Overture Maps, barvy střech z ortofota ČÚZK (CC BY 4.0).
+`iso/tree_canopy.json` (vyrobí ho `tools/live3d/tree_canopy.py rakovnik` v jádře, raccoonapps/3dmap#284): stromy
+podle skutečnosti, koruny z laseru DMP 1G a DMR 5G a z ortofota ČÚZK (CC BY 4.0), stromy a stromořadí
+© přispěvatelé OpenStreetMap (ODbL).
