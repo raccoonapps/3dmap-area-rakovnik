@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "name": "Městská knihovna Rakovník",
+  "position": [
+    13.7324282,
+    50.1042248
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "mestska-knihovna.glb",
+    "footprint_m": [
+      [
+        -15.87,
+        -11.98
+      ],
+      [
+        -9.56,
+        2.29
+      ],
+      [
+        -2.08,
+        19.48
+      ],
+      [
+        12.56,
+        16.21
+      ],
+      [
+        9.35,
+        -2.85
+      ],
+      [
+        6.6,
+        -18.38
+      ],
+      [
+        6.0,
+        -18.76
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:M%C4%9Bstsk%C3%A1_knihovna_Rakovn%C3%ADk_budovy.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jrnka ka",
+      "view": "celek z Husova náměstí: vpravo moderní šedá budova s proskleným průčelím a nápisem MĚSTSKÁ KNIHOVNA, vlevo červený dům s krémovými pásy, nápisovým vlysem a oranžovou valbovou střechou s vikýři"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:M%C4%9Bstsk%C3%A1_knihovna_Rakovn%C3%ADk.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jrnka ka",
+      "view": "červený dům knihovny z ulice: krémové římsy a šambrány, nápis MĚSTSKÁ KNIHOVNA na vlysu, oranžová taška"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114115977",
+      "license": "ODbL",
+      "note": "obrys budovy: Městská knihovna Rakovník, building=public, amenity=library"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114116020",
+      "license": "ODbL",
+      "note": "obrys budovy: Městská knihovna Rakovník, building=public, amenity=library, Husovo náměstí"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8591474",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Městská_knihovna_Rakovník",
+      "note": "kategorie fotografií budovy, Husovo náměstí čp. 167"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 12,8 m; okap 9,6 m, hřeben 13,9 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model ze dvou budov: moderní křídlo (plochá střecha, pásová okna, cedule) a červený dům s valbovou střechou; vikýře a nápisový vlys nejsou. Výšky z laseru DMP 1G (body budov proti terénu okolí)."
+}

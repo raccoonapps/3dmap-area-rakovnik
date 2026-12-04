@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "name": "Okresní soud v Rakovníku",
+  "position": [
+    13.7244301,
+    50.1057721
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "okresni-soud.glb",
+    "footprint_m": [
+      [
+        -30.67,
+        -3.06
+      ],
+      [
+        -27.21,
+        14.69
+      ],
+      [
+        7.6,
+        7.95
+      ],
+      [
+        11.21,
+        26.75
+      ],
+      [
+        22.43,
+        24.65
+      ],
+      [
+        11.56,
+        -31.3
+      ],
+      [
+        0.06,
+        -29.2
+      ],
+      [
+        4.07,
+        -9.82
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Sixtovo_n%C3%A1m%C4%9Bst%C3%AD,_okresn%C3%AD_soud_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "průčelí soudu na Sixtově náměstí: bílá fasáda s okrovými pásy a lizénami, trojúhelníkový štít s nápisem, šedá valbová střecha, socha K. H. Borovského"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Malcova,_okresn%C3%AD_soud_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "boční křídlo soudu z Malcovy ulice s ohradní zdí dvora"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_Sixtovo_n%C3%A1m%C4%9Bst%C3%AD_od_jihu.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zdenek952",
+      "view": "budova soudu z jihu se sochou K. H. Borovského"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114010250",
+      "license": "ODbL",
+      "note": "obrys budovy: building=yes"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8592748",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1207383910",
+      "license": "ODbL",
+      "note": "amenity=courthouse Okresní soud Rakovník"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:District_Court_in_Rakovník",
+      "note": "kategorie fotografií, Sixtovo náměstí čp. 76"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 13,6 m, hřeben 17,2 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: tři podlaží s okrovými pásy, valbová střecha nad obrysem OSM (tvar U s dvorem); štít nad vchodem není, cedule s názvem z OSM (amenity=courthouse)."
+}

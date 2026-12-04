@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "name": "Dům osvěty",
+  "position": [
+    13.7243247,
+    50.1052757
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "dum-osvety.glb",
+    "footprint_m": [
+      [
+        -18.59,
+        -12.75
+      ],
+      [
+        -13.99,
+        11.04
+      ],
+      [
+        24.21,
+        8.64
+      ],
+      [
+        23.69,
+        -1.79
+      ],
+      [
+        4.74,
+        -0.84
+      ],
+      [
+        4.84,
+        -12.17
+      ],
+      [
+        -3.58,
+        -13.02
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_D%C5%AFm_osv%C4%9Bty_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "celek z křižovatky: lososová barokní budova s valbovou střechou z tašek a vedle šedá patrová přístavba"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_D%C5%AFm_osv%C4%9Bty_(04).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "šedá přístavba s nápisem DŮM OSVĚTY nad vchodem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_D%C5%AFm_osv%C4%9Bty_(06).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "boční fasáda barokní části s pískovcovým soklem a okenicemi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114012569",
+      "license": "ODbL",
+      "note": "obrys budovy: Dům osvěty Rakovník, building=residential, amenity=theatre"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8592641",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Dům_osvěty_(Rakovník)",
+      "note": "kategorie fotografií, Dukelských hrdinů čp. 59; zařazená mezi kulturní památky Rakovník II"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 7,4 m, hřeben 10,4 m"
+    }
+  ],
+  "note": "Zjednodušený model: jeden hranol z obrysu OSM s valbovou střechou v barvě barokní budovy; šedá přístavba je naznačená jen cedulí."
+}

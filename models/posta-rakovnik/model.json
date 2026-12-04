@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "name": "Pošta Rakovník 1",
+  "position": [
+    13.7296851,
+    50.1039436
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "posta-rakovnik.glb",
+    "footprint_m": [
+      [
+        -10.67,
+        6.65
+      ],
+      [
+        -6.8,
+        18.93
+      ],
+      [
+        9.21,
+        13.87
+      ],
+      [
+        10.82,
+        10.89
+      ],
+      [
+        3.59,
+        -20.78
+      ],
+      [
+        -8.62,
+        -18.02
+      ],
+      [
+        -7.38,
+        -11.88
+      ],
+      [
+        -9.94,
+        -11.32
+      ],
+      [
+        -9.2,
+        -7.65
+      ],
+      [
+        -6.69,
+        -8.15
+      ],
+      [
+        -6.06,
+        -5.66
+      ],
+      [
+        -3.34,
+        -6.26
+      ],
+      [
+        -2.07,
+        0.24
+      ],
+      [
+        -2.68,
+        0.94
+      ],
+      [
+        -8.6,
+        2.96
+      ],
+      [
+        -7.73,
+        5.64
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._21,_po%C5%A1ta.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "nároží pošty z Husova náměstí: neorenesanční krémová fasáda, tmavá mansardová střecha se sochami a nárožní věžičkou s kopulí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovnik_posta_4130.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Krokodyl",
+      "view": "průčelí pošty do náměstí s nápisem POŠTA a obloukovými okny v přízemí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%A1_po%C5%A1ta.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zdenek952",
+      "view": "pošta jako vstup do Poštovní ulice, pohled z náměstí"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114125264",
+      "license": "ODbL",
+      "note": "obrys budovy: building=civic"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8590273",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://www.openstreetmap.org/node/5358668784",
+      "license": "ODbL",
+      "note": "amenity=post_office Rakovník 1, Česká pošta"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Pošta_Rakovník_1",
+      "note": "kategorie fotografií, Husovo náměstí čp. 21"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 10,6 m, hřeben 15,0 m"
+    }
+  ],
+  "note": "Zjednodušený model: hranol z obrysu OSM, strmá mansardová střecha jako valba, nárožní kopule nad rohem Husova náměstí a Poštovní; sochy a štukové ozdoby nejsou."
+}
