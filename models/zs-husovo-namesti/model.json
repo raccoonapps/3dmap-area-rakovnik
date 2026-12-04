@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "name": "2. základní škola Rakovník",
+  "position": [
+    13.7322514,
+    50.1034613
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "zs-husovo-namesti.glb",
+    "footprint_m": [
+      [
+        -6.24,
+        11.64
+      ],
+      [
+        -4.76,
+        24.12
+      ],
+      [
+        39.42,
+        11.49
+      ],
+      [
+        36.08,
+        -0.33
+      ],
+      [
+        24.71,
+        2.8
+      ],
+      [
+        23.48,
+        -1.62
+      ],
+      [
+        16.67,
+        -0.25
+      ],
+      [
+        2.11,
+        4.17
+      ],
+      [
+        3.45,
+        8.79
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m._%C4%8Dp._3,_2._Z%C5%A0.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "světle zelená třípatrová škola s trojúhelníkovým štítem, římsami a obloukovými okny v přízemí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovnik_zakladni_skola_4127.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Krokodyl",
+      "view": "škola na náměstí a vedle béžový čtyřpatrový dům"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114115995",
+      "license": "ODbL",
+      "note": "obrys budovy: building=school"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8590109",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114116003",
+      "license": "ODbL",
+      "note": "obrys budovy: building=school"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/25430955",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1205689521",
+      "license": "ODbL",
+      "note": "amenity=school 2.Základní škola, Husovo náměstí 3"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:2._ZŠ_Rakovník,_Husovo_náměstí",
+      "note": "kategorie fotografií"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 15,3 m, hřeben 19,7 m; okap 14,5 m, hřeben 19,1 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: hlavní budova na Husově náměstí čp. 3 a sousední čtyřpatrová budova školy; štít nad středem není. Cedule s názvem z OSM (2.Základní škola)."
+}
