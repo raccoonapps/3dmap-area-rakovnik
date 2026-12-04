@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "name": "Komín pivovaru Rakovník",
+  "position": [
+    13.7256471,
+    50.1060253
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "komin-pivovaru.glb",
+    "footprint_m": [
+      [
+        -2.3,
+        -2.3
+      ],
+      [
+        2.3,
+        -2.3
+      ],
+      [
+        2.3,
+        2.3
+      ],
+      [
+        -2.3,
+        2.3
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Havl%C3%AD%C4%8Dkova,_pivovar.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "komín nad pivovarem z Havlíčkovy ulice: kruhový cihlový dřík, nahoře světlá hlava"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Sixtovo_n%C3%A1m%C4%9Bst%C3%AD,_pivovar.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "komín za dlouhou budovou pivovaru s červenou střechou, ze Sixtova náměstí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_pivovar,_z_Malcovy.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "komín a štíty pivovaru z Malcovy ulice"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/14245193916",
+      "license": "ODbL",
+      "note": "man_made=chimney, height=49 (source:height VGHMÚř), ref:zabaged 7174410: poloha a výška"
+    }
+  ],
+  "note": "Zjednodušený model: kruhový cihlový komín 49 m, zužující se (průměr u paty a v hlavě odhadnutý z fotek), světlá hlava s tmavým okrajem; hromosvod a lávka nejsou."
+}
