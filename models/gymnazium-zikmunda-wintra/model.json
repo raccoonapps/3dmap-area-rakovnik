@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "name": "Gymnázium Zikmunda Wintra",
+  "position": [
+    13.7332297,
+    50.10436
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "gymnazium-zikmunda-wintra.glb",
+    "footprint_m": [
+      [
+        -32.44,
+        -7.29
+      ],
+      [
+        -20.62,
+        26.04
+      ],
+      [
+        20.38,
+        11.7
+      ],
+      [
+        32.42,
+        7.3
+      ],
+      [
+        21.2,
+        -25.87
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_%C5%BDi%C5%BEkovo_n%C3%A1m._%C4%8Dp._186,_gymn%C3%A1zium.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "krémová třípatrová budova gymnázia s červenou valbovou střechou ze Žižkova náměstí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Gymn%C3%A1zium_Zikmunda_Wintra.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů (cs:ŠJů)",
+      "view": "nároží gymnázia s pásy a římsami mezi podlažími"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_V_Hradb%C3%A1ch,_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD,_gymn%C3%A1zium.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "boční průčelí gymnázia z ulice V Hradbách"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114115947",
+      "license": "ODbL",
+      "note": "obrys budovy: building=school, Žižkovo nám. 186"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114116019",
+      "license": "ODbL",
+      "note": "obrys budovy: building=school"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1205692955",
+      "license": "ODbL",
+      "note": "amenity=school Gymnázium Zikmunda Wintra, Žižkovo náměstí 186"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Gymnázium_Zikmunda_Wintra",
+      "note": "kategorie fotografií"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 13,0 m, hřeben 17,9 m; okap 10,0 m, hřeben 13,7 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: třípatrová budova kolem malého dvora a menší sousední část, valbové střechy; výšky z laseru DMP 1G."
+}

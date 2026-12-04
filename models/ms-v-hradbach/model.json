@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "name": "1. mateřská škola Rakovník",
+  "position": [
+    13.7338886,
+    50.1041394
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "ms-v-hradbach.glb",
+    "footprint_m": [
+      [
+        -12.73,
+        -5.45
+      ],
+      [
+        -7.09,
+        11.18
+      ],
+      [
+        3.46,
+        7.5
+      ],
+      [
+        4.09,
+        9.11
+      ],
+      [
+        5.89,
+        8.47
+      ],
+      [
+        6.33,
+        9.56
+      ],
+      [
+        12.58,
+        7.34
+      ],
+      [
+        6.1,
+        -11.97
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_V_Hradb%C3%A1ch_%C4%8Dp._188.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "zelená patrová vila mateřské školy s valbovou střechou a balkonem, pohled ze Žižkova náměstí"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_M%C5%A0_V_Hradb%C3%A1ch_188.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "budova před opravou fasády: šedá omítka, porostlá břečťanem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_V_Hradb%C3%A1ch_188.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "pohled z ulice V Hradbách"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114114109",
+      "license": "ODbL",
+      "note": "obrys budovy: building=kindergarten, V Hradbách 188"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8591661",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/1205832430",
+      "license": "ODbL",
+      "note": "amenity=kindergarten 1. MŠ Rakovník, V Hradbách 188"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:V_Hradbách_čp._188_(Rakovník)",
+      "note": "kategorie fotografií"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 8,6 m, hřeben 13,3 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: patrová budova s valbovou střechou, barva fasády podle nejnovější fotky (zelená); balkon a římsy nejsou. Cedule s názvem z OSM."
+}

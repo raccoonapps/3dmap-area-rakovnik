@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "name": "Masarykova obchodní akademie",
+  "position": [
+    13.7374135,
+    50.1020518
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "obchodni-akademie.glb",
+    "footprint_m": [
+      [
+        -39.23,
+        -21.18
+      ],
+      [
+        -31.66,
+        -7.33
+      ],
+      [
+        -7.77,
+        -21.13
+      ],
+      [
+        -3.65,
+        -13.0
+      ],
+      [
+        -29.79,
+        1.91
+      ],
+      [
+        -22.9,
+        14.34
+      ],
+      [
+        -21.9,
+        13.82
+      ],
+      [
+        -19.6,
+        17.97
+      ],
+      [
+        8.35,
+        2.15
+      ],
+      [
+        8.41,
+        2.17
+      ],
+      [
+        15.92,
+        16.19
+      ],
+      [
+        15.38,
+        17.64
+      ],
+      [
+        -7.29,
+        30.28
+      ],
+      [
+        1.5,
+        46.67
+      ],
+      [
+        10.6,
+        41.54
+      ],
+      [
+        7.81,
+        36.4
+      ],
+      [
+        22.04,
+        28.47
+      ],
+      [
+        22.65,
+        28.53
+      ],
+      [
+        25.74,
+        33.86
+      ],
+      [
+        32.5,
+        29.96
+      ],
+      [
+        29.7,
+        24.86
+      ],
+      [
+        30.02,
+        23.99
+      ],
+      [
+        34.49,
+        21.48
+      ],
+      [
+        32.44,
+        17.7
+      ],
+      [
+        32.47,
+        17.41
+      ],
+      [
+        33.36,
+        16.91
+      ],
+      [
+        3.81,
+        -37.14
+      ],
+      [
+        2.81,
+        -36.58
+      ],
+      [
+        1.73,
+        -36.3
+      ],
+      [
+        -1.97,
+        -36.93
+      ],
+      [
+        -5.73,
+        -34.79
+      ],
+      [
+        -6.81,
+        -32.07
+      ],
+      [
+        -7.56,
+        -30.71
+      ],
+      [
+        -11.71,
+        -28.35
+      ],
+      [
+        -15.15,
+        -34.56
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_%C4%8Dp._1222,_Masarykova_obchodn%C3%AD_akademie.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "bílá funkcionalistická budova školy s cihlovou částí a pásy oken, pohled z Pražské ulice"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Masarykova_obchodn%C3%AD_akademie_Rakovn%C3%ADk.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Boxip",
+      "view": "budova akademie od kruhového objezdu se sudem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_%C4%8Cerm%C3%A1kovy_sady,_%C4%8Dp._1222,_obchodn%C3%AD_akademie_a_st%C5%99edn%C3%AD_zem%C4%9Bd%C4%9Blsk%C3%A1_%C5%A1kola.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "zadní trakt z Čermákových sadů"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114125925",
+      "license": "ODbL",
+      "note": "obrys budovy: building=school"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8603146",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Masarykova_obchodní_akademie_Rakovník",
+      "note": "kategorie fotografií, Pražská čp. 1222"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 8,1 m; střecha 15,8 m; střecha 23,4 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Tvar z obrysu OSM a laseru DMP 1G: tři výškové úrovně (8, 16 a 23 m nad terénem). Budova čp. 1222 je společná s Střední zemědělskou školou; cihlové části jen soklem."
+}
