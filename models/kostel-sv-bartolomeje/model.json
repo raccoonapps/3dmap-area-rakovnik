@@ -11,6 +11,163 @@
     "file": "kostel-sv-bartolomeje.glb",
     "footprint_m": [[-19.9, -14.3], [3.05, -14.3], [3.05, -7.5], [18.0, -7.5], [21.8, -1.45], [18.0, 4.6], [10.7, 4.6], [10.7, 11.0], [-19.9, 11.0]]
   },
+  "interior": {
+    "file": "interior.glb",
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Hlavn%C3%AD_lo%C4%8F_s_olt%C3%A1%C5%99em_v_rekonstrukci.JPG",
+        "license": "CC BY-SA 3.0",
+        "author": "Doubka",
+        "view": "hlavní loď k oltáři během rekonstrukce (2012): lomené arkády, klenba, presbytář"
+      },
+      {
+        "provided_by_user": true,
+        "view": "loď k oltáři: arkády v okrových a tmavě červených pruzích, modrá klenba s hvězdami a malovanými žebry, lavice, červený koberec, kazatelna na pilíři, barokní boční oltář, chórové lavice, socha Panny Marie",
+        "note": "fotky uživatele, v repu nejsou"
+      }
+    ],
+    "points": [
+      {
+        "id": "kostel",
+        "title": "Kostel sv. Bartoloměje",
+        "text": "Pozdně gotický trojlodní kostel. Lodě pocházejí z přelomu 15. a 16. století, v letech 1885–1896 ho puristicky obnovil Josef Mocker. Obnova interiéru skončila v srpnu 2023 po dvanácti letech a stála 10,7 milionu korun: hlavní oltář, freska sv. Doroty, pískovcová dlažba, pieta, cínová křtitelnice, nové dubové lavice, osvětlení a ozvučení. Interiér v mapě je zjednodušený model.",
+        "sources": [
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "stavební vývoj, Mockerova obnova"
+          },
+          {
+            "url": "https://rakovnicky.denik.cz/zpravy-region/chram-bartolomej-rakovnik-rekonstrukce-pout-slavnost/",
+            "license": "citace se zdrojem",
+            "note": "rekonstrukce dokončená 2023, rozsah a cena"
+          }
+        ]
+      },
+      {
+        "id": "kazatelna",
+        "title": "Rejskova kazatelna",
+        "text": "Kamennou kazatelnu ve tvaru kalichu vytesal Matěj Rejsek z jednoho bloku pískovce. Zdroje ji kladou do let 1503–1505, nejčastěji uvádějí rok 1504. Stříšku nad ní přidal při obnově v roce 1885 Josef Mocker. V mapě je tvar jen naznačený.",
+        "sources": [
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "autor, materiál, datace, stříška"
+          },
+          {
+            "url": "https://www.rkfrakovnik.cz/farnost/kostely/kostel-sv-bartolomeje/",
+            "license": "citace se zdrojem",
+            "note": "kazatelna Matěje Rejska"
+          },
+          {
+            "url": "https://www.kudyznudy.cz/aktivity/chram-sv-bartolemeje-v-rakovniku",
+            "license": "citace se zdrojem",
+            "note": "datace kazatelny"
+          }
+        ]
+      },
+      {
+        "id": "fresky",
+        "title": "Fresky v presbytáři",
+        "text": "Na severní stěně presbytáře je cyklus nástěnných maleb s osmi výjevy, zdroje na nich uvádějí sv. Bartoloměje a pravděpodobně sv. Dorotu. Datace se liší: první polovina 14. století (Wikipedie, farnost), nebo přelom 14. a 15. století (Kudy z nudy, Hrady.cz). Freska sv. Doroty byla obnovena v roce 2023. V mapě jsou malby jen naznačené.",
+        "sources": [
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "fresky na severní stěně presbytáře"
+          },
+          {
+            "url": "https://www.rkfrakovnik.cz/farnost/kostely/kostel-sv-bartolomeje/",
+            "license": "citace se zdrojem",
+            "note": "datace fresek"
+          },
+          {
+            "url": "https://www.kudyznudy.cz/aktivity/chram-sv-bartolemeje-v-rakovniku",
+            "license": "citace se zdrojem",
+            "note": "jiná datace"
+          },
+          {
+            "url": "https://www.hrady.cz/kostel-sv-bartolomeje-rakovnik",
+            "license": "citace se zdrojem",
+            "note": "jiná datace"
+          },
+          {
+            "url": "https://rakovnicky.denik.cz/zpravy-region/chram-bartolomej-rakovnik-rekonstrukce-pout-slavnost/",
+            "license": "citace se zdrojem",
+            "note": "obnova fresky sv. Doroty"
+          }
+        ]
+      },
+      {
+        "id": "oltar",
+        "title": "Hlavní oltář",
+        "text": "Novogotický hlavní oltář z roku 1875 (Wikipedie uvádí autora Josefa Heidelberka) je asi 12 m vysoký, 3,3 m široký a má tři věžičky. Nahradil barokní oltář z roku 1695. Obnoven byl při rekonstrukci dokončené v roce 2023.",
+        "sources": [
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "rok, autor, rozměry, předchozí oltář"
+          },
+          {
+            "url": "https://rakovnicky.denik.cz/zpravy-region/chram-bartolomej-rakovnik-rekonstrukce-pout-slavnost/",
+            "license": "citace se zdrojem",
+            "note": "obnova oltáře"
+          }
+        ]
+      },
+      {
+        "id": "varhany",
+        "title": "Varhany",
+        "text": "Varhany postavil v roce 1896 Em. Š. Petr ze Žižkova jako opus 94, mají dva manuály. Jejich podoba a umístění na západní kruchtě jsou v mapě odhad. Na lavici varhaníka si můžeš sednout a zahrát si.",
+        "sources": [
+          {
+            "url": "https://www.rkfrakovnik.cz/farnost/varhany-v-kostele-sv-bartolomeje/",
+            "license": "citace se zdrojem",
+            "note": "stavitel, rok, opus, počet manuálů"
+          }
+        ]
+      },
+      {
+        "id": "krtitelnice",
+        "title": "Cínová křtitelnice",
+        "text": "Cínovou křtitelnici odlil konvář Jan z Rakovníka. Datace se ve zdrojích liší: farnost uvádí léta 1490 a 1591, Wikipedie rok 1499. Obnovena byla při rekonstrukci v roce 2023. Její umístění je v mapě odhad.",
+        "sources": [
+          {
+            "url": "https://www.rkfrakovnik.cz/farnost/kostely/kostel-sv-bartolomeje/",
+            "license": "citace se zdrojem",
+            "note": "konvář, datace"
+          },
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "jiná datace"
+          },
+          {
+            "url": "https://rakovnicky.denik.cz/zpravy-region/chram-bartolomej-rakovnik-rekonstrukce-pout-slavnost/",
+            "license": "citace se zdrojem",
+            "note": "obnova křtitelnice"
+          }
+        ]
+      },
+      {
+        "id": "nahrobky",
+        "title": "Náhrobní desky",
+        "text": "Pod kruchtou a u chórových lavic jsou náhrobní desky, mezi nimi deska Johanky Rejskové z roku 1591 z červeného mramoru a náhrobek rodiny Libertinů z roku 1730. Jejich poloha je v mapě odhad.",
+        "sources": [
+          {
+            "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Rakovn%C3%ADk)",
+            "license": "CC BY-SA 4.0",
+            "note": "náhrobní desky v kostele"
+          },
+          {
+            "url": "https://www.rkfrakovnik.cz/farnost/kostely/kostel-sv-bartolomeje/",
+            "license": "citace se zdrojem",
+            "note": "náhrobní desky v kostele"
+          }
+        ]
+      }
+    ]
+  },
   "references": [
     {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_kostel_svat%C3%A9ho_Bartolom%C4%9Bje,_z_ulice_V_Hradb%C3%A1ch.jpg", "license": "CC BY-SA 3.0", "author": "ŠJů", "view": "od severu: věž z kvádrů se strmou jehlanovou střechou, nižší severní boční loď, vysoká břidlicová střecha lodi, sanktusník, štít s kraby"},
     {"url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_kostel_sv._Bartolom%C4%9Bje.jpg", "license": "CC BY 4.0", "author": "ŠJů", "view": "od západu z náměstí: štít s kraby a křížem, dvě nárožní fiály, velké lomené okno, věž vlevo za štítem"},
@@ -22,5 +179,5 @@
     {"url": "https://www.openstreetmap.org/way/30985851", "license": "ODbL", "note": "poloha, obrys s opěráky, height=25 a roof:height=9 (hřeben 25 m)"},
     {"url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer", "license": "ČÚZK, uvedení zdroje", "note": "ortofoto: poloha věže (v obrysu OSM chybí) a nižší střechy bočních lodí"}
   ],
-  "note": "Zjednodušený model: střední loď se sedlovou střechou, nižší boční lodě s pultovými střechami, presbytář s 3/8 závěrem; poloha a velikost věže odhadnuté z ortofota a fotek, výška věže (34 m) odečtená z fotek."
+  "note": "Zjednodušený model: střední loď se sedlovou střechou, nižší boční lodě s pultovými střechami, presbytář s 3/8 závěrem; poloha a velikost věže odhadnuté z ortofota a fotek, výška věže (34 m) odečtená z fotek. Interiér (interior.glb, zdroj v source/interior.mjs): trojlodí o třech polích s lomenými arkádami, presbytář o třech polích, kruchta s varhanami, kazatelna, oltáře a lavice; půdorys polí podle opěráků a oken vnějšího modelu, výšky kleneb odhad."
 }
