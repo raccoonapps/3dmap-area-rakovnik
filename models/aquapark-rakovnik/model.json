@@ -104,7 +104,12 @@
       "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
       "license": "CC BY 4.0, ČÚZK",
       "note": "DMP 1G: nízká hala 8,2 m, bazénová hala 13,7 m, nejvyšší místo 17,2 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: poloha věže v severním výstupku obrysu, trasa světle modrého a oranžového tobogánu, rozsah vyšší bazénové haly"
     }
   ],
-  "note": "Zjednodušený model: hala z obrysu OSM, vyšší bazénová hala, věž 6 × 6,5 m s prosklením (poloha věže odhadnutá z laseru a fotek), tobogány jako trubky po šroubovicích, jejich trasa je přibližná."
+  "note": "Zjednodušený model: nízká hala z obrysu OSM (8,2 m) s pásy oken, vyšší bazénová hala nad jižní částí (13,7 m) a věž 17,2 m s dřevěným obkladem a prosklenou stěnou v severním výstupku obrysu u silnice. Tobogány jako trubky podle ortofota ČÚZK (náklon vyvýšených částí na snímku opravený odhadem 0,15 m na metr výšky), výšky a konce tras jsou přibližné."
 }

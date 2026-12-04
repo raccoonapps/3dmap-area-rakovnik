@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "name": "Pivní sud Bakalář na kruhovém objezdu u Střelnice",
+  "position": [
+    13.7382694,
+    50.1024287
+  ],
+  "rotation_deg": -15,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "none"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "ostrov-sud-bakalar.glb",
+    "footprint_m": [
+      [
+        8.5,
+        0.0
+      ],
+      [
+        7.85,
+        3.25
+      ],
+      [
+        6.01,
+        6.01
+      ],
+      [
+        3.25,
+        7.85
+      ],
+      [
+        0.0,
+        8.5
+      ],
+      [
+        -3.25,
+        7.85
+      ],
+      [
+        -6.01,
+        6.01
+      ],
+      [
+        -7.85,
+        3.25
+      ],
+      [
+        -8.5,
+        0.0
+      ],
+      [
+        -7.85,
+        -3.25
+      ],
+      [
+        -6.01,
+        -6.01
+      ],
+      [
+        -3.25,
+        -7.85
+      ],
+      [
+        -0.0,
+        -8.5
+      ],
+      [
+        3.25,
+        -7.85
+      ],
+      [
+        6.01,
+        -6.01
+      ],
+      [
+        7.85,
+        -3.25
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1,_kruhov%C3%BD_objezd_u_St%C5%99elnice_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "sud z jihu (2025): ležící sud z tmavých dužin s černými obručemi, červený nápis 1454 Bakalář Dobré pivo., bílé dno s nápisem 570 let; nízká kamenná zídka a keře"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1,_kruhov%C3%BD_objezd_u_St%C5%99elnice_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "celý ostrov z jihu (2025): dlážděný lem z kostek, kruhová zídka, val keřů, sud uprostřed osou zhruba východ–západ"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Frant._Diepolta,_Pra%C5%BEsk%C3%A1,_kruhov%C3%BD_objezd_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "ostrov z jihovýchodu (2025)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/node/11234330138",
+      "license": "ODbL",
+      "note": "Pivní sud na kruhovém objezdu v Rakovníku (tourism=artwork, installation), poloha"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q123721292",
+      "license": "CC0",
+      "note": "pivní sud Bakalář na kruhovém objezdu u Střelnice v Rakovníku; Drobné památky 68979"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Sud_piva_Bakal%C3%A1%C5%99_v_kruhov%C3%A9m_objezdu_u_St%C5%99elnice_v_Rakovn%C3%ADku",
+      "note": "kategorie fotografií"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/30985691",
+      "license": "ODbL",
+      "note": "okružní křižovatka Pražská (junction=roundabout)"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: střed ostrova, poloměr porostu se zídkou 5,8 m a dlážděného lemu 8,5 m"
+    }
+  ],
+  "note": "Středový ostrov se sudem podle fotek z dubna 2025 (na fotkách z roku 2021 je místo sudu kulatá modrá cedule Bakalář). Rozměry sudu (délka 2,6 m, průměr 1,8 m) a výška keřů odhadnuté z fotek, natočení osy z polohy fotografa; malé nápisy (1454, Dobré pivo.) nejsou."
+}

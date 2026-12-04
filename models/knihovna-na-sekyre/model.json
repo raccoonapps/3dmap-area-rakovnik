@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "name": "Městská knihovna, Na Sekyře čp. 2123",
+  "position": [
+    13.7293064,
+    50.1023474
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "knihovna-na-sekyre.glb",
+    "footprint_m": [
+      [
+        -31.84,
+        2.36
+      ],
+      [
+        -31.32,
+        4.69
+      ],
+      [
+        -28.88,
+        4.18
+      ],
+      [
+        -27.44,
+        10.74
+      ],
+      [
+        -4.22,
+        5.55
+      ],
+      [
+        -0.36,
+        20.53
+      ],
+      [
+        6.94,
+        18.64
+      ],
+      [
+        6.62,
+        17.19
+      ],
+      [
+        23.11,
+        12.76
+      ],
+      [
+        15.84,
+        -22.4
+      ],
+      [
+        3.81,
+        -19.55
+      ],
+      [
+        5.24,
+        -12.82
+      ],
+      [
+        -30.87,
+        -4.73
+      ],
+      [
+        -29.42,
+        1.78
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Na_Seky%C5%99e_%C4%8Dp._2123.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "budova od parkoviště: přízemí z červených cihel, šedé betonové patro se svislými žebry a okny, vysoký cihlový blok bez oken, nápis MĚSTSKÁ KNIHOVNA"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_m%C4%9Bstsk%C3%A1_knihovna_II.jpg",
+      "license": "CC BY 3.0",
+      "author": "Aktron",
+      "view": "průčelí z ulice: schodiště ke vstupu, šedé křídlo s pásy oken a cihlový blok uprostřed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114121066",
+      "license": "ODbL",
+      "note": "obrys budovy: building=civic"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8611971",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 9,5 m; střecha 18,7 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: nízká část (přízemí cihlové, patro šedé) z obrysu OSM a vysoký cihlový blok podle laseru DMP 1G (plocha nad 14 m); svislá žebra a schodiště nejsou."
+}

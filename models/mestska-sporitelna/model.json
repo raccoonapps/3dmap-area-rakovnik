@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "name": "Městská spořitelna (Komerční banka)",
+  "position": [
+    13.7293477,
+    50.1039117
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "mestska-sporitelna.glb",
+    "footprint_m": [
+      [
+        -12.66,
+        -18.57
+      ],
+      [
+        -8.04,
+        6.4
+      ],
+      [
+        -7.59,
+        6.34
+      ],
+      [
+        -5.34,
+        16.83
+      ],
+      [
+        -4.9,
+        16.77
+      ],
+      [
+        -3.14,
+        24.35
+      ],
+      [
+        -3.24,
+        24.48
+      ],
+      [
+        -3.09,
+        24.55
+      ],
+      [
+        -2.02,
+        29.15
+      ],
+      [
+        -1.41,
+        28.45
+      ],
+      [
+        17.15,
+        22.85
+      ],
+      [
+        13.14,
+        10.17
+      ],
+      [
+        12.25,
+        10.45
+      ],
+      [
+        11.4,
+        7.91
+      ],
+      [
+        10.69,
+        8.11
+      ],
+      [
+        9.24,
+        3.75
+      ],
+      [
+        10.88,
+        3.14
+      ],
+      [
+        8.11,
+        -5.52
+      ],
+      [
+        7.03,
+        -6.47
+      ],
+      [
+        6.01,
+        -6.31
+      ],
+      [
+        1.32,
+        -16.6
+      ],
+      [
+        -2.58,
+        -34.72
+      ],
+      [
+        -12.38,
+        -32.65
+      ],
+      [
+        -9.51,
+        -19.28
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Husovo_n%C3%A1m._22,_Rakovn%C3%ADk_-_spo%C5%99itelna.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hedvika Šimková",
+      "view": "průčelí do Husova náměstí: tmavá kamenná (žulová) fasáda, dvě patra po pěti oknech s hnědými rámy, přízemí s velkými výlohami a vchodem, cedule KB, plochá střecha"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_m%C4%9Bstsk%C3%A1_spo%C5%99itelna_-_KB.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "spořitelna mezi poštou a sousedním domem, pohled z náměstí"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114125304",
+      "license": "ODbL",
+      "note": "obrys budovy: building=civic"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8590281",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 8,9 m; střecha 15,6 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Zjednodušený model: přední blok do náměstí (výška z laseru DMP 1G) s tmavou kamennou fasádou, přízemím s výlohami a dvěma patry oken, nižší zadní část dvora; sochy na nárožních pilířích sousedů nejsou. Adresa Husovo náměstí čp. 22 z RÚIAN."
+}
