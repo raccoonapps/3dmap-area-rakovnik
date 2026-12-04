@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "name": "Zimní stadion města Rakovníka",
+  "position": [
+    13.7403721,
+    50.0989148
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "zimni-stadion.glb",
+    "footprint_m": [
+      [
+        -42.43,
+        -15.12
+      ],
+      [
+        -6.5,
+        43.48
+      ],
+      [
+        -0.81,
+        39.96
+      ],
+      [
+        1.26,
+        43.15
+      ],
+      [
+        20.03,
+        31.32
+      ],
+      [
+        17.95,
+        28.1
+      ],
+      [
+        31.96,
+        19.49
+      ],
+      [
+        29.67,
+        15.8
+      ],
+      [
+        31.43,
+        14.67
+      ],
+      [
+        34.45,
+        19.51
+      ],
+      [
+        42.62,
+        14.3
+      ],
+      [
+        6.75,
+        -44.1
+      ],
+      [
+        -1.49,
+        -39.07
+      ],
+      [
+        20.11,
+        -3.19
+      ],
+      [
+        -0.13,
+        -36.27
+      ],
+      [
+        -1.46,
+        -35.51
+      ],
+      [
+        -3.79,
+        -39.28
+      ],
+      [
+        -4.17,
+        -39.12
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_zimn%C3%AD_stadion.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "dlouhá hala zimního stadionu s plechovou střechou a světlíky za cihlovým plotem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_n%C3%A1b%C5%99._Dr._Bene%C5%A1e_%C4%8Dp._2332,_zimn%C3%AD_stadion_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "vstup s modrou omítkou, stříškou a nápisem ZIMNÍ STADION MĚSTA RAKOVNÍKA"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_n%C3%A1b%C5%99._Dr._Bene%C5%A1e_%C4%8Dp._2332,_zimn%C3%AD_stadion,_p%C5%99es_potok.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "stadion přes Rakovnický potok: bílé a modré budovy restaurace a ubytovny"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210610",
+      "license": "ODbL",
+      "note": "obrys budovy: Zimní stadion města Rakovníka, building=yes, nábřeží Dr. Beneše 2332"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/114210816",
+      "license": "ODbL",
+      "note": "obrys budovy: building=civic"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/49137999",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Zimní_stadion_města_Rakovníka",
+      "note": "kategorie fotografií, nábřeží Dr. Beneše čp. 2332"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 5,8 m, hřeben 8,6 m; střecha 6,3 m"
+    }
+  ],
+  "note": "Zjednodušený model: hala s nízkou valbovou střechou a pásem oken, vedle patrová budova restaurace a ubytovny; výšky z laseru DMP 1G."
+}
