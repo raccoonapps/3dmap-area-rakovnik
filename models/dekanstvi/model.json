@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "name": "Děkanství (fara)",
+  "position": [
+    13.7343963,
+    50.103844
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "dekanstvi.glb",
+    "footprint_m": [
+      [
+        -10.37,
+        0.8
+      ],
+      [
+        -6.08,
+        8.43
+      ],
+      [
+        -2.02,
+        6.28
+      ],
+      [
+        -1.73,
+        6.72
+      ],
+      [
+        -0.24,
+        6.01
+      ],
+      [
+        -0.45,
+        5.42
+      ],
+      [
+        10.48,
+        -0.41
+      ],
+      [
+        5.99,
+        -8.52
+      ],
+      [
+        -3.44,
+        -3.65
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_d%C4%9Bkanstv%C3%AD.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů",
+      "view": "patrový dům děkanství s červenou valbovou střechou, bílým soklem a vchodem v cihlovém ostění"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_V_Hradb%C3%A1ch,_d%C4%9Bkanstv%C3%AD.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "děkanství z ulice V Hradbách u městských hradeb"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_br%C3%A1na_a_d%C4%9Bkanstv%C3%AD.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "Pražská brána a vpravo děkanství"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114114129",
+      "license": "ODbL",
+      "note": "obrys budovy: Římskokatolická farnost Rakovník, building=civic, V Hradbách 189"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8591679",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Deanery_in_Rakovník",
+      "note": "kategorie fotografií, V Hradbách čp. 189"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 8,7 m, hřeben 12,0 m"
+    }
+  ],
+  "note": "Zjednodušený model: dvě podlaží, valbová střecha, světlý sokl. Sídlo Římskokatolické farnosti Rakovník (OSM)."
+}

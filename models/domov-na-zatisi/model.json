@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "name": "Domov seniorů Na Zátiší",
+  "position": [
+    13.7383779,
+    50.1018151
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "domov-na-zatisi.glb",
+    "footprint_m": [
+      [
+        -35.75,
+        1.99
+      ],
+      [
+        -31.32,
+        10.43
+      ],
+      [
+        -21.04,
+        5.09
+      ],
+      [
+        -19.44,
+        8.15
+      ],
+      [
+        -22.53,
+        9.76
+      ],
+      [
+        -17.03,
+        20.47
+      ],
+      [
+        37.68,
+        -10.34
+      ],
+      [
+        31.69,
+        -21.05
+      ],
+      [
+        -10.19,
+        2.24
+      ],
+      [
+        -16.54,
+        -9.04
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Frant._Diepolta_%C4%8Dp._1787,_domov_senior%C5%AF_Na_Z%C3%A1ti%C5%A1%C3%AD_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "cihlový šestipatrový blok domova seniorů a nižší vstupní část s pásovými okny"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Frant._Diepolta_%C4%8Dp._1787,_domov_senior%C5%AF_Na_Z%C3%A1ti%C5%A1%C3%AD_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "pohled přes trávník na cihlové bloky domova"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Frant._Diepolta_%C4%8Dp._1787,_domov_senior%C5%AF_Na_Z%C3%A1ti%C5%A1%C3%AD.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "průčelí do ulice Frant. Diepolta s nápisem DOMOV SENIORŮ RAKOVNÍK nad vchodem"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114125862",
+      "license": "ODbL",
+      "note": "obrys budovy: Domov Seniorů Rakovník, building=civic, amenity=social_facility"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8608652",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Domov_Na_Zátiší_Rakovník",
+      "note": "kategorie fotografií, Frant. Diepolta čp. 1787"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 5,3 m; střecha 18,4 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Tvar z obrysu OSM a laseru DMP 1G: nízká část 5 m a vysoký blok 19 m (plocha, kde laser měří přes 12 m). Cihlová fasáda, plochá střecha."
+}
