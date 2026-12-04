@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "vanocni-strom",
+      "title": "Vánoční strom na Husově náměstí",
+      "type": "christmas-tree",
+      "position": [13.728829, 50.104472],
+      "season": [[11, 29], [1, 6]],
+      "note": "Strom stojí od 22. 11. 2026, rozsvícený 29. 11. 2026. Výšku ani konec zdroje neuvádějí: výchozí výška jádra, konec jako vánoční výzdoba (6. 1.). Poloha je stálé místo stromu v OSM.",
+      "sources": [
+        {"url": "https://rakovnicky.denik.cz/volny-cas/vanocni-strom-uz-stoji-na-husove-namesti-podivejte-se-na-jeho-cestu-rakovnikem/", "note": "strom na Husově náměstí od 22. 11. 2026"},
+        {"url": "https://rakovnicky.denik.cz/volny-cas/rakovnik-zahajil-advent-vanocni-strom-rozzaril-namesti-vecer-hraje-lunetic/", "note": "rozsvícení 29. 11. 2026"},
+        {"url": "https://www.openstreetmap.org/node/11383247838", "license": "ODbL", "note": "poloha: Vánoční strom (natural=tree, seasonal=winter)"}
+      ]
+    },
+    {
+      "id": "rakovnicky-advent",
+      "title": "Rakovnický advent na Husově náměstí",
+      "type": "christmas-market",
+      "position": [13.730215, 50.104232],
+      "dates": ["2026-11-29", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-20"],
+      "from": "14:00",
+      "to": "20:00",
+      "heading_deg": 106,
+      "note": "Stánky každou adventní sobotu a neděli 29. 11. – 20. 12. 2026 do 20 h. Program začíná podle dne mezi 12:45 a 15:30, otevírací dobu stánků zdroje neuvádějí; 14 h je přibližný začátek. Počet stánků neuvedený (výchozí jádra). Poloha je těžiště náměstí (OSM way 912232670), osa podél náměstí.",
+      "sources": [
+        {"url": "https://www.kudyznudy.cz/akce/rakovnicky-advent", "note": "29. 11. – 20. 12. 2026 do 20 h, stánky každou adventní sobotu a neděli"},
+        {"url": "https://www.infocentrum-rakovnik.cz/infocentrum/kalendar-akci/?categ=71", "note": "dny a začátky programu"},
+        {"url": "https://www.mesto-rakovnik.cz/obcan/volny-cas/kultura/kalendar-akci/rakovnicky-advent-2026-cely-program-1818_1796cs388.html", "note": "Husovo náměstí"},
+        {"url": "https://www.openstreetmap.org/way/912232670", "license": "ODbL", "note": "poloha a orientace Husova náměstí"}
+      ]
+    },
+    {
+      "id": "adventni-jarmark",
+      "title": "Tradiční adventní jarmark",
+      "type": "christmas-market",
+      "position": [13.7334, 50.103967],
+      "dates": ["2026-12-10"],
+      "from": "08:00",
+      "to": "16:00",
+      "heading_deg": 109,
+      "note": "Čtvrtek 10. 12. 2026 8–16 h na Žižkově náměstí před knihovnou a gymnáziem. Počet stánků neuvedený (výchozí jádra).",
+      "sources": [
+        {"url": "https://www.infocentrum-rakovnik.cz/infocentrum/kalendar-akci/tradicni-adventni-jarmark-1816_1791cs.html", "note": "termín, čas a místo"},
+        {"url": "https://www.openstreetmap.org/relation/12379382", "license": "ODbL", "note": "poloha a orientace Žižkova náměstí"}
+      ]
+    }
+  ]
+}
