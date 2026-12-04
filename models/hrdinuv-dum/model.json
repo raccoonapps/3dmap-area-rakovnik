@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "name": "Hrdinův dům",
+  "position": [
+    13.7308751,
+    50.1014233
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "hrdinuv-dum.glb",
+    "footprint_m": [
+      [
+        -10.73,
+        -1.22
+      ],
+      [
+        -7.73,
+        9.52
+      ],
+      [
+        8.42,
+        5.68
+      ],
+      [
+        9.76,
+        3.45
+      ],
+      [
+        6.5,
+        -10.42
+      ],
+      [
+        -4.85,
+        -7.75
+      ],
+      [
+        -3.85,
+        -3.64
+      ],
+      [
+        -10.24,
+        -2.11
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_N%C3%A1dra%C5%BEn%C3%AD_%C4%8Dp._469,_Hrdin%C5%AFv_d%C5%AFm.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "krémová secesní vila s červenou mansardovou střechou a nárožní věží s jehlanem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_N%C3%A1dra%C5%BEn%C3%AD_%C4%8Dp._469,_Hrdin%C5%AFv_d%C5%AFm_(02).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "nároží s válcovou věží a vchodem"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_N%C3%A1dra%C5%BEn%C3%AD_%C4%8Dp._469,_Hrdin%C5%AFv_d%C5%AFm,_p%C5%99es_most.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "dům přes most z Nádražní ulice"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210831",
+      "license": "ODbL",
+      "note": "obrys budovy: Hrdinův dům, building=residential"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8595810",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Hrdinův_dům_(Rakovník)",
+      "note": "kategorie fotografií, Nádražní čp. 469; zařazená mezi kulturní památky Rakovník II"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): okap 11,0 m, hřeben 15,1 m"
+    }
+  ],
+  "note": "Zjednodušený model: tři podlaží, strmá střecha a válcová nárožní věž se špičatou střechou; štukové ozdoby a vikýře nejsou."
+}

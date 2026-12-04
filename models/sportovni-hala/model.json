@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "name": "Sportovní hala Rakovník",
+  "position": [
+    13.7355026,
+    50.1004389
+  ],
+  "rotation_deg": 0,
+  "base": {
+    "mode": "terrain",
+    "offset_m": 0
+  },
+  "match": {
+    "mode": "footprint"
+  },
+  "clear_trees_radius_m": 0,
+  "shape": {
+    "type": "glb",
+    "file": "sportovni-hala.glb",
+    "footprint_m": [
+      [
+        -35.18,
+        -30.63
+      ],
+      [
+        -26.87,
+        -7.78
+      ],
+      [
+        -29.67,
+        -6.7
+      ],
+      [
+        -20.02,
+        20.09
+      ],
+      [
+        -17.16,
+        18.88
+      ],
+      [
+        -12.94,
+        30.28
+      ],
+      [
+        20.89,
+        17.8
+      ],
+      [
+        19.49,
+        14.35
+      ],
+      [
+        25.15,
+        11.98
+      ],
+      [
+        26.61,
+        15.41
+      ],
+      [
+        38.54,
+        11.08
+      ],
+      [
+        27.82,
+        -17.42
+      ],
+      [
+        16.52,
+        -13.2
+      ],
+      [
+        13.14,
+        -22.35
+      ],
+      [
+        -14.96,
+        -11.95
+      ],
+      [
+        -23.01,
+        -34.95
+      ]
+    ]
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_sportovn%C3%AD_hala.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "zelená obkladová fasáda haly s oranžovou schodišťovou částí a vysokými pásy oken"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_n%C3%A1b%C5%99._Dr._Bene%C5%A1e_2354,_sportovn%C3%AD_hala_(01).jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "hala z nábřeží Dr. Beneše s nižšími přístavbami"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_sportovn%C3%AD_hala_a_aquapark.jpg",
+      "license": "CC BY 4.0",
+      "author": "ŠJů",
+      "view": "sportovní hala a aquapark od parkoviště"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openstreetmap.org/way/114210762",
+      "license": "ODbL",
+      "note": "obrys budovy: building=civic"
+    },
+    {
+      "url": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/8614172",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "RÚIAN: stavební objekt"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Sportovní_hala_Rakovník",
+      "note": "kategorie fotografií, nábřeží Dr. Beneše čp. 2354"
+    },
+    {
+      "url": "https://atom.cuzk.gov.cz/DMP1G-SJTSK/DMP1G-SJTSK.xml",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "DMP 1G (body budov proti terénu okolí): střecha 7,2 m; střecha 16,8 m"
+    },
+    {
+      "url": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer",
+      "license": "CC BY 4.0, ČÚZK",
+      "note": "ortofoto: barva střechy"
+    }
+  ],
+  "note": "Tvar z obrysu OSM a laseru DMP 1G: nízké přístavby 7 m a hala 17 m (plocha nad 11 m). Zelený obklad, oranžové lemy; nápisy restaurace a ubytovny nejsou."
+}
